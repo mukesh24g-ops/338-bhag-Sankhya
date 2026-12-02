@@ -1,1 +1,1716 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>निर्वाचक नामावली 2026 - भाग 338 (जसराना)</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0284c7" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="मतदाता 338" />
+  <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/1077/1077114.png" />
+  <style>
+    :root {
+      --bg: #eef2ff;
+      --card: #ffffff;
+      --surface: #f8fafc;
+      --border: #dbeafe;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+      --blue: #0284c7;
+      --blue-dark: #0369a1;
+      --indigo: #4f46e5;
+      --purple: #7c3aed;
+      --green: #16a34a;
+      --teal: #059669;
+      --orange: #f59e0b;
+      --rose: #e11d48;
+      --amber-bg: #fef3c7;
+      --amber-text: #92400e;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      padding-bottom: 40px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 8px 10px 24px;
+    }
+
+    /* Compact Header */
+    .header-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 12px;
+      box-shadow: var(--shadow);
+      margin-bottom: 8px;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .ac-badge {
+      color: var(--blue);
+    }
+
+    .part-badge {
+      color: var(--text);
+    }
+
+    .booth-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--text);
+      margin: 2px 0;
+    }
+
+    .meta-line {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-bottom: 7px;
+    }
+
+    .stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid #e2e8f0;
+    }
+
+    .stat-pill.primary {
+      background: #e0f2fe;
+      color: #0369a1;
+      border-color: #bae6fd;
+    }
+
+    .install-banner {
+      display: none;
+      margin-top: 8px;
+      padding: 7px 10px;
+      border-radius: 10px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #1e40af;
+    }
+
+    .install-banner.show {
+      display: flex;
+    }
+
+    .install-btn {
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    /* Sticky Search & Filter Box */
+    .sticky-panel {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 9px 10px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+      margin-bottom: 8px;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .search-input-wrap {
+      position: relative;
+      flex: 1;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 11px;
+      color: #64748b;
+      font-size: 14px;
+      pointer-events: none;
+    }
+
+    #searchInput {
+      width: 100%;
+      padding: 9px 32px 9px 32px;
+      border: 1.5px solid #93c5fd;
+      border-radius: 11px;
+      font-size: 14.5px;
+      color: var(--text);
+      background: #fff;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+
+    #searchInput:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.12);
+    }
+
+    .clear-search-btn {
+      position: absolute;
+      right: 8px;
+      background: #e2e8f0;
+      color: #334155;
+      border: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .clear-search-btn.visible {
+      display: flex;
+    }
+
+    .toggle-filter-btn {
+      background: #f8fafc;
+      color: #1e293b;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 11px;
+      padding: 8px 11px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .toggle-filter-btn.active {
+      background: #e0f2fe;
+      border-color: #7dd3fc;
+      color: #0369a1;
+    }
+
+    .status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 7px;
+      padding-top: 6px;
+      border-top: 1px solid #f1f5f9;
+      font-size: 11.5px;
+      color: var(--muted);
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .count-badge {
+      background: #e0f2fe;
+      color: #0369a1;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .sort-badge {
+      background: #f1f5f9;
+      color: #334155;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid #e2e8f0;
+    }
+
+    /* Collapsible Filter Drawer */
+    .filter-drawer {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed #cbd5e1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .filter-drawer.collapsed {
+      display: none;
+    }
+
+    .select-box {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1.5px solid #cbd5e1;
+      background: #f8fafc;
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      outline: none;
+    }
+
+    .match-toggle-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+
+    .mode-btn {
+      padding: 7px 10px;
+      border-radius: 999px;
+      border: 1.5px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .mode-btn.active {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: #ffffff;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1.5px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .filter-pill.active-indigo {
+      background: var(--indigo);
+      border-color: var(--indigo);
+      color: #ffffff;
+    }
+
+    .filter-pill.active-purple {
+      background: var(--purple);
+      border-color: var(--purple);
+      color: #ffffff;
+    }
+
+    .filter-pill.quick-new {
+      background: #ecfdf5;
+      border-color: #a7f3d0;
+      color: #065f46;
+    }
+
+    .filter-pill.quick-new.active {
+      background: #059669;
+      border-color: #059669;
+      color: #ffffff;
+    }
+
+    .filter-pill.quick-senior {
+      background: #fefce8;
+      border-color: #fde68a;
+      color: #92400e;
+    }
+
+    .filter-pill.quick-senior.active {
+      background: #d97706;
+      border-color: #d97706;
+      color: #ffffff;
+    }
+
+    .filter-footer-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .reset-btn {
+      background: #fee2e2;
+      color: #b91c1c;
+      border: 1px solid #fecaca;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    /* Selected Voter Detail & Family Card */
+    .detail-card {
+      background: var(--card);
+      border: 2px solid #93c5fd;
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: 0 6px 20px rgba(37, 99, 235, 0.12);
+      margin-bottom: 10px;
+      display: none;
+    }
+
+    .detail-card.open {
+      display: block;
+    }
+
+    .detail-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid #e2e8f0;
+      margin-bottom: 10px;
+    }
+
+    .detail-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .serial-pill {
+      background: #fef3c7;
+      color: #92400e;
+      font-weight: 800;
+      font-size: 12.5px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid #fde68a;
+    }
+
+    .detail-name {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .close-detail-btn {
+      background: var(--rose);
+      color: #ffffff;
+      border: none;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 440px) {
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .info-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 9px 10px;
+    }
+
+    .info-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748b;
+      margin-bottom: 2px;
+    }
+
+    .info-val {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .info-sub {
+      font-size: 12px;
+      color: #475569;
+      margin-top: 2px;
+    }
+
+    .epic-val {
+      color: var(--teal);
+      font-size: 15.5px;
+      letter-spacing: 0.4px;
+    }
+
+    .action-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+
+    .action-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+
+    .act-btn {
+      border: none;
+      border-radius: 11px;
+      padding: 10px 10px;
+      font-size: 13px;
+      font-weight: 800;
+      color: #ffffff;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    }
+
+    .act-btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-wa { background: var(--green); }
+    .btn-blue { background: var(--blue); }
+    .btn-teal { background: var(--teal); }
+    .btn-orange { background: var(--orange); }
+    .btn-purple { background: var(--purple); }
+
+    /* Family Section */
+    .family-section {
+      background: #f8fafc;
+      border: 1px solid #dbeafe;
+      border-radius: 12px;
+      padding: 9px 10px;
+    }
+
+    .family-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 8px;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .house-badge {
+      background: #e0e7ff;
+      color: #3730a3;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+    }
+
+    .member-count-badge {
+      background: #dcfce7;
+      color: #166534;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+    }
+
+    .family-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .family-member-row {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 7px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .family-member-row.current {
+      border: 1.5px solid var(--blue);
+      background: #f0f9ff;
+    }
+
+    .fm-main {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .fm-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .fm-epic {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--teal);
+      white-space: nowrap;
+    }
+
+    /* Voter Cards List */
+    .voter-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .voter-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 10px 12px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: border-color 0.15s, transform 0.1s;
+    }
+
+    .voter-card:hover {
+      border-color: #60a5fa;
+    }
+
+    .voter-card.selected {
+      border: 2px solid var(--blue);
+      background: #f0f9ff;
+    }
+
+    .voter-card.deleted {
+      border-color: #fecaca;
+      background: #fffafb;
+    }
+
+    .vc-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .vc-name-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .vc-serial {
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .vc-name {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .vc-house {
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .vc-mid {
+      font-size: 13px;
+      color: #334155;
+      margin-bottom: 5px;
+    }
+
+    .vc-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .vc-epic {
+      font-weight: 800;
+      color: var(--teal);
+      background: #ecfdf5;
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .tag-add {
+      background: #dbeafe;
+      color: #1d4ed8;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 5px;
+    }
+
+    .tag-del {
+      background: #fee2e2;
+      color: #b91c1c;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 5px;
+    }
+
+    .empty-state {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 16px;
+      text-align: center;
+      display: none;
+    }
+
+    .empty-state.show {
+      display: block;
+    }
+
+    .load-more-wrap {
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    .load-more-btn {
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      border-radius: 11px;
+      padding: 10px 20px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      z-index: 200;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      display: none;
+      max-width: 92vw;
+      text-align: center;
+    }
+
+    /* Modal for WhatsApp Fallback & Print Sheet */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      z-index: 150;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #ffffff;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 520px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 14px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.25);
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .modal-title {
+      font-size: 15.5px;
+      font-weight: 800;
+    }
+
+    .share-textarea {
+      width: 100%;
+      min-height: 170px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 10px;
+      font-size: 13px;
+      font-family: inherit;
+      color: var(--text);
+      background: #f8fafc;
+      margin-bottom: 10px;
+      resize: vertical;
+    }
+
+    /* Print Slip Sheet */
+    .slip-sheet {
+      border: 2px solid #0f172a;
+      border-radius: 10px;
+      padding: 12px;
+      background: #ffffff;
+      color: #000000;
+      margin-bottom: 10px;
+    }
+
+    .slip-head {
+      text-align: center;
+      border-bottom: 1.5px solid #0f172a;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+    }
+
+    .slip-head h3 {
+      margin: 0 0 2px;
+      font-size: 15px;
+    }
+
+    .slip-head p {
+      margin: 0;
+      font-size: 12px;
+    }
+
+    .slip-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      margin-top: 6px;
+    }
+
+    .slip-table th, .slip-table td {
+      border: 1px solid #334155;
+      padding: 5px 6px;
+      text-align: left;
+    }
+
+    .slip-table th {
+      background: #f1f5f9;
+    }
+
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #printModal, #printModal * {
+        visibility: visible;
+      }
+      #printModal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        background: #fff;
+        padding: 0;
+        display: block !important;
+      }
+      #printModal .modal-box {
+        box-shadow: none;
+        max-width: 100%;
+        padding: 0;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Compact Top Header -->
+    <header class="header-card">
+      <div class="header-top">
+        <span class="ac-badge">96 जसराना (सामान्य)</span>
+        <span>•</span>
+        <span class="part-badge">भाग संख्या 338</span>
+      </div>
+      <div class="booth-title">338 - प्रा.पा. घाघऊ नगला पाण्डे</div>
+      <div class="meta-line">अनुभाग: 1-घाघऊ नगला पाण्डे • अर्हता: 01-01-2026 • प्रकाशन: 10-04-2026</div>
+      <div class="stats-row">
+        <span class="stat-pill primary">कुल मतदाता: 748</span>
+        <span class="stat-pill">पुरुष: 405</span>
+        <span class="stat-pill">महिला: 343</span>
+        <span class="stat-pill">मूल: 678 | परिवर्धन: 73 | विलोपन: 3</span>
+      </div>
+      <div id="installBanner" class="install-banner">
+        <span>📲 इसे मोबाइल ऐप की तरह होम स्क्रीन पर जोड़ें</span>
+        <button id="installAppBtn" class="install-btn">ऐप इंस्टॉल करें</button>
+      </div>
+    </header>
+
+    <!-- Sticky Search & Auto-Collapse Filter Bar -->
+    <section class="sticky-panel">
+      <div class="search-row">
+        <div class="search-input-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="नाम, EPIC, मकान नं. या पिता/पति का नाम खोजें..." autocomplete="off" />
+          <button type="button" id="clearSearchBtn" class="clear-search-btn" title="साफ़ करें">✕</button>
+        </div>
+        <button type="button" id="toggleFilterBtn" class="toggle-filter-btn">फ़िल्टर दिखाएँ</button>
+      </div>
+
+      <div class="status-bar">
+        <div>
+          <span id="resultCountBadge" class="count-badge">751 प्रविष्टियाँ</span>
+          <span id="activeFilterSummary" style="margin-left:4px;"></span>
+        </div>
+        <span class="sort-badge">क्रम: मकान संख्या wise</span>
+      </div>
+
+      <div id="filterDrawer" class="filter-drawer collapsed">
+        <select id="fieldSelect" class="select-box" aria-label="खोज फ़ील्ड चुनें">
+          <option value="all">सभी फ़ील्ड (नाम / पिता / मकान / EPIC / आयु)</option>
+          <option value="name">केवल मतदाता नाम</option>
+          <option value="relation">केवल पिता / पति / माता का नाम</option>
+          <option value="house">केवल मकान संख्या</option>
+          <option value="epic">केवल EPIC नंबर</option>
+          <option value="age">केवल आयु</option>
+        </select>
+
+        <div class="match-toggle-grid">
+          <button type="button" id="modeStartBtn" class="mode-btn active">शुरू से</button>
+          <button type="button" id="modeAnywhereBtn" class="mode-btn">कहीं भी</button>
+        </div>
+
+        <div class="pill-group" id="listTypeGroup">
+          <button type="button" class="filter-pill active-indigo" data-type="all">सभी (751)</button>
+          <button type="button" class="filter-pill" data-type="मूल">मूल (675)</button>
+          <button type="button" class="filter-pill" data-type="परिवर्धन">परिवर्धन (73)</button>
+          <button type="button" class="filter-pill" data-type="विलोपित">विलोपित (3)</button>
+        </div>
+
+        <div class="pill-group" id="genderGroup">
+          <button type="button" class="filter-pill active-purple" data-gender="all">सभी लिंग</button>
+          <button type="button" class="filter-pill" data-gender="पुरुष">पुरुष</button>
+          <button type="button" class="filter-pill" data-gender="महिला">महिला</button>
+        </div>
+
+        <div class="pill-group">
+          <button type="button" id="quickNewBtn" class="filter-pill quick-new">🆕 नए मतदाता (18-21)</button>
+          <button type="button" id="quickSeniorBtn" class="filter-pill quick-senior">👴 वरिष्ठ नागरिक (80+)</button>
+        </div>
+
+        <div class="filter-footer-row">
+          <select id="ageRangeSelect" class="select-box" aria-label="आयु वर्ग चुनें">
+            <option value="all">सभी आयु</option>
+            <option value="18-21">18 से 21 वर्ष</option>
+            <option value="22-35">22 से 35 वर्ष</option>
+            <option value="36-59">36 से 59 वर्ष</option>
+            <option value="60-79">60 से 79 वर्ष</option>
+            <option value="80+">80 वर्ष या अधिक</option>
+          </select>
+          <button type="button" id="resetAllBtn" class="reset-btn">रीसेट करें</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Voter Detail & Family Card -->
+    <section id="detailCard" class="detail-card" aria-live="polite"></section>
+
+    <!-- Voter Results List -->
+    <main id="voterList" class="voter-list"></main>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="empty-state">
+      <div style="font-size:16px;font-weight:800;margin-bottom:4px;">दिए गए फ़िल्टर या खोज से कोई मतदाता नहीं मिला</div>
+      <div style="font-size:13px;color:var(--muted);margin-bottom:12px;">खोज शब्द या फ़िल्टर बदलकर पुनः प्रयास करें।</div>
+      <button type="button" id="emptyResetBtn" class="act-btn btn-blue" style="padding:9px 18px;">सभी फ़िल्टर साफ़ करें</button>
+    </div>
+
+    <div id="loadMoreWrap" class="load-more-wrap" style="display:none;">
+      <button type="button" id="loadMoreBtn" class="load-more-btn">और मतदाता दिखाएँ</button>
+    </div>
+  </div>
+
+  <!-- WhatsApp & Share Fallback Modal -->
+  <div id="shareModal" class="modal-backdrop">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div id="shareModalTitle" class="modal-title">WhatsApp पर्ची शेयर</div>
+        <button type="button" class="close-detail-btn" onclick="closeModal('shareModal')">बंद करें ✕</button>
+      </div>
+      <textarea id="shareTextArea" class="share-textarea" readonly></textarea>
+      <div class="action-grid-2">
+        <a id="waDirectLink" href="#" target="_blank" rel="noopener" class="act-btn btn-wa" style="text-decoration:none;">📲 WhatsApp खोलें</a>
+        <button type="button" id="copyModalTextBtn" class="act-btn btn-teal">📋 संदेश कॉपी करें</button>
+      </div>
+      <button type="button" id="nativeShareBtn" class="act-btn btn-blue" style="width:100%;margin-top:7px;">📤 अन्य ऐप से शेयर करें</button>
+    </div>
+  </div>
+
+  <!-- Print Slip Sheet Modal -->
+  <div id="printModal" class="modal-backdrop">
+    <div class="modal-box">
+      <div class="modal-head no-print">
+        <div id="printModalTitle" class="modal-title">मतदाता पर्ची प्रिंट</div>
+        <button type="button" class="close-detail-btn" onclick="closeModal('printModal')">बंद करें ✕</button>
+      </div>
+      <div id="printSheetContainer"></div>
+      <div class="action-grid-2 no-print">
+        <button type="button" onclick="triggerSystemPrint()" class="act-btn btn-orange">🖨️ प्रिंट / PDF सेव करें</button>
+        <button type="button" id="copySlipTextBtn" class="act-btn btn-teal">📋 पर्ची कॉपी करें</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const BOOTH_INFO = {
+      ac: "96 जसराना (सामान्य)",
+      part: "338",
+      booth: "338 - प्रा.पा. घाघऊ नगला पाण्डे",
+      section: "1-घाघऊ नगला पाण्डे",
+      qualifyingDate: "01-01-2026",
+      pubDate: "10-04-2026"
+    };
+
+    const VOTERS_DATA = [{"s":1,"n":"राजीव चौहान","rt":"पिता","rn":"दुर्गविजय सिंह","h":"1","a":62,"g":"पुरुष","e":"WFH0611434","t":"मूल"},{"s":2,"n":"रमन चौहान","rt":"पिता","rn":"दुर्गविजय सिंह","h":"1","a":54,"g":"पुरुष","e":"UP/69/340/0669071","t":"मूल"},{"s":3,"n":"रेखा","rt":"पति","rn":"संजीव कुमार","h":"01","a":52,"g":"महिला","e":"WFH3156833","t":"मूल"},{"s":4,"n":"जितेंद्र कुमार","rt":"पिता","rn":"चिंताराम","h":"01","a":35,"g":"पुरुष","e":"WFH3314986","t":"मूल"},{"s":5,"n":"अभय कुमार","rt":"पिता","rn":"यादराम","h":"1","a":27,"g":"पुरुष","e":"WFH2998268","t":"मूल"},{"s":6,"n":"प्रदीप कुमार","rt":"पिता","rn":"देवेंद्र सिंह","h":"01","a":27,"g":"पुरुष","e":"WFH3315108","t":"मूल"},{"s":7,"n":"कुमारी शालिनी","rt":"पिता","rn":"प्रेम सिंह","h":"1","a":26,"g":"महिला","e":"WFH2998276","t":"मूल"},{"s":8,"n":"मोहर सिंह","rt":"पिता","rn":"देवेंद्र सिंह","h":"01","a":24,"g":"पुरुष","e":"WFH3313525","t":"मूल"},{"s":9,"n":"विष्णु कुमार","rt":"पिता","rn":"विजयपाल","h":"01","a":23,"g":"पुरुष","e":"WFH3315165","t":"मूल"},{"s":10,"n":"रजनी सिंह","rt":"पति","rn":"प्रबल प्रताप सिंह चौहान","h":"2","a":68,"g":"महिला","e":"UP/69/340/0669075","t":"मूल"},{"s":11,"n":"प्रबल प्रताप सिंह चौहान","rt":"पिता","rn":"गजराज सिंह","h":"2","a":67,"g":"पुरुष","e":"UP/69/340/0669074","t":"मूल"},{"s":12,"n":"प्रसूनप्रताप सिंह चौहान","rt":"पिता","rn":"गजराज सिंह","h":"2","a":58,"g":"पुरुष","e":"UP/69/340/0669076","t":"मूल"},{"s":13,"n":"रवेन्द्र सिंह","rt":"पिता","rn":"पंचीलाल","h":"43","a":46,"g":"पुरुष","e":"WFH0260422","t":"मूल"},{"s":14,"n":"लक्ष्मी","rt":"पति","rn":"रवेन्द्र सिंह","h":"43","a":49,"g":"महिला","e":"WFH1263870","t":"मूल"},{"s":15,"n":"रचित चौहान","rt":"पिता","rn":"दुर्ग विजय सिंह","h":"02","a":40,"g":"पुरुष","e":"WFH1476902","t":"मूल"},{"s":16,"n":"शिखा चौहान","rt":"पिता","rn":"प्रबल प्रताप सिंह चौहान","h":"2","a":39,"g":"महिला","e":"WFH3691177","t":"मूल"},{"s":17,"n":"चित्रा चौहान","rt":"पति","rn":"रचित चौहान","h":"2","a":36,"g":"महिला","e":"WFH2168714","t":"मूल"},{"s":18,"n":"नितिन चौहान","rt":"पिता","rn":"प्रबल प्रताप सिंह चौहान","h":"2","a":35,"g":"पुरुष","e":"WFH3691185","t":"मूल"},{"s":19,"n":"पूर्णिमा सिंह","rt":"पति","rn":"नितिन चौहान","h":"2","a":27,"g":"महिला","e":"WFH3526365","t":"मूल"},{"s":20,"n":"सचिन","rt":"पिता","rn":"रवींद्र सिंह","h":"43","a":23,"g":"पुरुष","e":"WFH3711348","t":"मूल"},{"s":21,"n":"श्रेयांशी","rt":"पिता","rn":"प्रसून प्रताप सिंह चौहान","h":"2","a":22,"g":"महिला","e":"WFH3526357","t":"मूल"},{"s":22,"n":"साधना देवी","rt":"पति","rn":"दुर्गेश सिंह","h":"3","a":59,"g":"महिला","e":"WFH1361187","t":"मूल"},{"s":23,"n":"रमेश सिंह","rt":"पिता","rn":"अमर सिंह","h":"3","a":57,"g":"पुरुष","e":"UP/69/340/0669083","t":"मूल"},{"s":24,"n":"अनीता देवी","rt":"पति","rn":"दिनेशचन्द्र","h":"3","a":45,"g":"महिला","e":"WFH3714227","t":"मूल"},{"s":25,"n":"अतुल कुमार धाकरे","rt":"पिता","rn":"दुर्गेश कुमार","h":"3","a":39,"g":"पुरुष","e":"WFH1361179","t":"मूल"},{"s":26,"n":"साधना","rt":"पति","rn":"अतुल कुमार","h":"3","a":36,"g":"महिला","e":"WFH2003234","t":"मूल"},{"s":27,"n":"अनुज कुमार","rt":"पिता","rn":"दुर्गेश सिंह","h":"3","a":34,"g":"पुरुष","e":"WFH2335214","t":"मूल"},{"s":28,"n":"गरिमा देवी","rt":"पति","rn":"अनुज कुमार","h":"3","a":27,"g":"महिला","e":"WFH2903599","t":"मूल"},{"s":29,"n":"शोभा सिंग जादोन","rt":"पति","rn":"दिपेंद्र सिंग जादोन","h":"03","a":25,"g":"महिला","e":"WFH3424314","t":"मूल"},{"s":30,"n":"दीपेंद्र सिंह","rt":"पिता","rn":"दिनेश सिंह","h":"03","a":22,"g":"पुरुष","e":"WFH3452828","t":"मूल"},{"s":31,"n":"रोहित कुमार","rt":"पिता","rn":"रमेश सिंह","h":"3","a":20,"g":"पुरुष","e":"WFH3830296","t":"मूल"},{"s":32,"n":"दिनेश सिंह","rt":"पिता","rn":"अमर सिंह","h":"३","a":61,"g":"पुरुष","e":"UP/69/340/0669081","t":"मूल"},{"s":33,"n":"वावू खां","rt":"पिता","rn":"मिटठू खां","h":"4","a":91,"g":"पुरुष","e":"UP/69/340/0669098","t":"मूल"},{"s":34,"n":"जैवून","rt":"पति","rn":"वावू खां","h":"4","a":88,"g":"महिला","e":"UP/69/340/0669099","t":"मूल"},{"s":35,"n":"यूनूस खां","rt":"पिता","rn":"वावू खां","h":"4","a":61,"g":"पुरुष","e":"UP/69/340/0669100","t":"मूल"},{"s":36,"n":"शरोजवेगम","rt":"पति","rn":"युनूस खां","h":"4","a":59,"g":"महिला","e":"UP/69/340/0669101","t":"मूल"},{"s":37,"n":"सलीम खां","rt":"पिता","rn":"वावू खां","h":"4","a":58,"g":"पुरुष","e":"UP/69/340/0669102","t":"मूल"},{"s":38,"n":"दलीप खां","rt":"पिता","rn":"वावू खां","h":"4","a":50,"g":"पुरुष","e":"WFH0340000","t":"मूल"},{"s":39,"n":"राम शंकर","rt":"पिता","rn":"रतन सिंह","h":"4","a":42,"g":"पुरुष","e":"UP/69/340/0669103","t":"मूल"},{"s":40,"n":"सकील","rt":"पिता","rn":"यूनिस खाँ","h":"4","a":33,"g":"पुरुष","e":"WFH2003267","t":"मूल"},{"s":41,"n":"नाजरीन बेगम","rt":"पति","rn":"सकील खां","h":"4","a":30,"g":"महिला","e":"WFH2804128","t":"मूल"},{"s":42,"n":"मुमीन खां","rt":"पिता","rn":"युनिस खां","h":"4","a":27,"g":"पुरुष","e":"WFH2805224","t":"मूल"},{"s":43,"n":"हासिम खान","rt":"पिता","rn":"युनिश","h":"4","a":26,"g":"पुरुष","e":"WFH3848868","t":"विलोपित"},{"s":44,"n":"हिना परवीन","rt":"पिता","rn":"दलीप खा","h":"4","a":21,"g":"महिला","e":"WFH3600665","t":"मूल"},{"s":45,"n":"शिफा","rt":"पति","rn":"हासिम खान","h":"4","a":21,"g":"महिला","e":"WFH3848892","t":"मूल"},{"s":46,"n":"सिमरन","rt":"पिता","rn":"सलीम खां","h":"04","a":20,"g":"महिला","e":"WFH3646387","t":"मूल"},{"s":47,"n":"मो जायद","rt":"पिता","rn":"दिलीप खां","h":"4","a":19,"g":"पुरुष","e":"WFH3845641","t":"मूल"},{"s":48,"n":"मो इरफ़ान","rt":"पिता","rn":"दिलीप खां","h":"4","a":19,"g":"पुरुष","e":"WFH3846839","t":"मूल"},{"s":49,"n":"समियां","rt":"पति","rn":"छोटे खां","h":"5","a":73,"g":"महिला","e":"UP/69/340/0669106","t":"मूल"},{"s":50,"n":"बब्लू खां","rt":"पिता","rn":"छोटे खां","h":"5","a":50,"g":"पुरुष","e":"UP/69/340/0669107","t":"मूल"},{"s":51,"n":"सोनू","rt":"पिता","rn":"साधू राम","h":"5","a":41,"g":"पुरुष","e":"DGZ1634229","t":"मूल"},{"s":52,"n":"रेखा देवी","rt":"पति","rn":"मोहन सिंह","h":"5","a":41,"g":"महिला","e":"WFH1264332","t":"मूल"},{"s":53,"n":"मंजू","rt":"पति","rn":"सोनू सिंह","h":"5","a":36,"g":"महिला","e":"WFH2604940","t":"मूल"},{"s":54,"n":"अतीक खान","rt":"पिता","rn":"बबलू खान","h":"5","a":22,"g":"पुरुष","e":"WFH3813680","t":"मूल"},{"s":55,"n":"इर्शाद खान","rt":"पिता","rn":"बबलू खान","h":"5","a":22,"g":"पुरुष","e":"WFH3609922","t":"विलोपित"},{"s":56,"n":"अशोक कुमार","rt":"पिता","rn":"कल्लू","h":"5 क","a":41,"g":"पुरुष","e":"WFH0339788","t":"मूल"},{"s":57,"n":"अनीता देवी","rt":"पति","rn":"अशोक कुमार","h":"5क","a":33,"g":"महिला","e":"WFH1593128","t":"मूल"},{"s":58,"n":"उषा देवी","rt":"पति","rn":"महेन्द्र सिंह","h":"6","a":68,"g":"महिला","e":"UP/69/340/0669097","t":"मूल"},{"s":59,"n":"रामवीर सिंह","rt":"पिता","rn":"भोजराज","h":"6","a":49,"g":"पुरुष","e":"WFH0571489","t":"मूल"},{"s":60,"n":"मिलन कुमारी","rt":"पति","rn":"रामवीर सिंह","h":"6","a":45,"g":"महिला","e":"WFH0571422","t":"मूल"},{"s":61,"n":"राजीव कुमार","rt":"पिता","rn":"महेन्द्र सिंह","h":"6","a":41,"g":"पुरुष","e":"WFH1264308","t":"मूल"},{"s":62,"n":"राजेश","rt":"पिता","rn":"महेन्द्र सिंह","h":"6","a":35,"g":"पुरुष","e":"WFH2802379","t":"मूल"},{"s":63,"n":"संजीव कुमार","rt":"पिता","rn":"महेन्द्र सिंह","h":"6","a":34,"g":"पुरुष","e":"WFH2003291","t":"मूल"},{"s":64,"n":"अनीता देवी","rt":"पति","rn":"राजेश कुमार","h":"6","a":34,"g":"महिला","e":"WFH2802247","t":"मूल"},{"s":65,"n":"मोहिनी","rt":"पिता","rn":"महेन्द्र सिंह","h":"6","a":27,"g":"महिला","e":"WFH2802213","t":"मूल"},{"s":66,"n":"ईशु","rt":"माता","rn":"उषा देवी","h":"6","a":21,"g":"पुरुष","e":"WFH3645587","t":"मूल"},{"s":67,"n":"स्माइल खां","rt":"पिता","rn":"शिवराती खां","h":"7","a":66,"g":"पुरुष","e":"UP/69/340/0669087","t":"मूल"},{"s":68,"n":"राजीव कुमार","rt":"पिता","rn":"पूरन सिंह","h":"7","a":43,"g":"पुरुष","e":"WFH1333236","t":"मूल"},{"s":69,"n":"कलयान सिंह","rt":"पिता","rn":"दत्त सिंह","h":"7","a":43,"g":"पुरुष","e":"WFH0611376","t":"मूल"},{"s":70,"n":"गीतम सिंह","rt":"पिता","rn":"रामपाल सिंह","h":"7","a":41,"g":"पुरुष","e":"WFH1476845","t":"मूल"},{"s":71,"n":"सोनिका सिंह","rt":"पति","rn":"गीतम सिंह","h":"7","a":37,"g":"महिला","e":"WFH1476852","t":"मूल"},{"s":72,"n":"नीलू देवी","rt":"पति","rn":"कलियान सिंह","h":"7","a":37,"g":"महिला","e":"WFH3691193","t":"मूल"},{"s":73,"n":"विजय प्रताप सिंह","rt":"पिता","rn":"दत्त सिंह","h":"7","a":34,"g":"पुरुष","e":"WFH1692136","t":"मूल"},{"s":74,"n":"अबिताब","rt":"पिता","rn":"स्मैल खान","h":"07","a":26,"g":"पुरुष","e":"WFH2915163","t":"मूल"},{"s":75,"n":"गुलशेर","rt":"पिता","rn":"स्मैल खान","h":"07","a":26,"g":"पुरुष","e":"WFH2915197","t":"मूल"},{"s":76,"n":"ओमपाल सिंह","rt":"पिता","rn":"वुद्ध सिंह","h":"8","a":63,"g":"पुरुष","e":"WFH0611368","t":"मूल"},{"s":77,"n":"प्रेमपाल सिंह","rt":"पिता","rn":"वुद्ध सिंह","h":"8","a":61,"g":"पुरुष","e":"UP/69/340/0669060","t":"मूल"},{"s":78,"n":"रामपाल सिंह","rt":"पिता","rn":"वुद्ध सिंह","h":"8","a":59,"g":"पुरुष","e":"UP/69/340/0669061","t":"मूल"},{"s":79,"n":"श्यामपाल सिंह","rt":"पिता","rn":"वुद्ध सिंह","h":"8","a":55,"g":"पुरुष","e":"UP/69/340/0669062","t":"मूल"},{"s":80,"n":"इंद्रावती","rt":"पति","rn":"प्रेमपाल","h":"8","a":51,"g":"महिला","e":"WFH3817988","t":"मूल"},{"s":81,"n":"उर्मिला देवी","rt":"पति","rn":"विजेन्द्र सिंह","h":"8 क","a":66,"g":"महिला","e":"WFH0611814","t":"मूल"},{"s":82,"n":"अनिल कुमार","rt":"पिता","rn":"विजेन्द्र सिंह","h":"8 क","a":42,"g":"पुरुष","e":"WFH0611822","t":"मूल"},{"s":83,"n":"सुरेशवावू","rt":"पिता","rn":"देवी सिंह","h":"9","a":67,"g":"पुरुष","e":"UP/69/340/0669055","t":"मूल"},{"s":84,"n":"मधु","rt":"पति","rn":"सुरेशवावू","h":"9","a":65,"g":"महिला","e":"UP/69/340/0669056","t":"मूल"},{"s":85,"n":"नरेश कुमार","rt":"पिता","rn":"देवी सिंह","h":"9","a":63,"g":"पुरुष","e":"UP/69/340/0669057","t":"मूल"},{"s":86,"n":"अमित","rt":"पिता","rn":"सुरेश बाबू","h":"9","a":34,"g":"पुरुष","e":"WFH2003317","t":"मूल"},{"s":87,"n":"प्रियंका देवी","rt":"पति","rn":"अमित","h":"9","a":26,"g":"महिला","e":"WFH2915759","t":"मूल"},{"s":88,"n":"सुमित कुमार","rt":"पिता","rn":"सुरेश चंद्रा","h":"09","a":23,"g":"पुरुष","e":"WFH3424330","t":"मूल"},{"s":89,"n":"दीपक कुमार","rt":"पिता","rn":"सुरेशचंद्र","h":"9","a":22,"g":"पुरुष","e":"WFH3844933","t":"मूल"},{"s":90,"n":"ज्ञयान देवी","rt":"पति","rn":"शैतान सिंह","h":"10","a":93,"g":"महिला","e":"UP/69/340/0669051","t":"मूल"},{"s":91,"n":"वीरवहादुर सिंह","rt":"पिता","rn":"शैतान सिंह","h":"10","a":53,"g":"पुरुष","e":"UP/69/340/0669052","t":"मूल"},{"s":92,"n":"सुमन","rt":"पति","rn":"वीर बहादूर","h":"10","a":50,"g":"महिला","e":"DGZ1633536","t":"मूल"},{"s":93,"n":"पंकज","rt":"पिता","rn":"सैतान सिंह","h":"10","a":32,"g":"पुरुष","e":"WFH2003325","t":"मूल"},{"s":94,"n":"साधना","rt":"पति","rn":"लालू","h":"10","a":30,"g":"महिला","e":"WFH2604999","t":"मूल"},{"s":95,"n":"शिवम कुमार","rt":"पिता","rn":"वीरबहादुर सिंह","h":"10","a":26,"g":"पुरुष","e":"WFH3711314","t":"मूल"},{"s":96,"n":"ओमकार","rt":"पिता","rn":"वीर बहादुर","h":"10","a":25,"g":"पुरुष","e":"WFH2973824","t":"मूल"},{"s":97,"n":"अरविंद","rt":"पिता","rn":"वीर बहादुर सिंह","h":"10","a":22,"g":"पुरुष","e":"WFH3655156","t":"मूल"},{"s":98,"n":"दशरथ सिंह","rt":"पिता","rn":"रामदयाल","h":"11","a":69,"g":"पुरुष","e":"UP/69/340/0669091","t":"मूल"},{"s":99,"n":"जसवन्त सिंह","rt":"पिता","rn":"रामदयाल","h":"11","a":64,"g":"पुरुष","e":"UP/69/340/0669093","t":"मूल"},{"s":100,"n":"नीरजकुमारी","rt":"पति","rn":"जसवन्त सिंह","h":"11","a":60,"g":"महिला","e":"UP/69/340/0669094","t":"मूल"},{"s":101,"n":"अफजल मुहम्मद","rt":"पिता","rn":"इस्लाम","h":"11","a":44,"g":"पुरुष","e":"WFH0611855","t":"मूल"},{"s":102,"n":"दीपेन्द्र प्रताप","rt":"पिता","rn":"जसवंत","h":"11","a":37,"g":"पुरुष","e":"WFH3434859","t":"मूल"},{"s":103,"n":"कीर्ती","rt":"पति","rn":"देपेन्द्र प्रताप","h":"11","a":29,"g":"महिला","e":"WFH3691078","t":"मूल"},{"s":104,"n":"दिव्यांशू प्रताप","rt":"पिता","rn":"जसवन्त सिंह","h":"11","a":27,"g":"पुरुष","e":"WFH2802403","t":"मूल"},{"s":105,"n":"प्रियंका बैस","rt":"पति","rn":"दिव्याशु प्रताप","h":"11","a":27,"g":"महिला","e":"WFH3712882","t":"मूल"},{"s":106,"n":"सपना गौर","rt":"पिता","rn":"जसवंत सिंह","h":"11","a":25,"g":"महिला","e":"WFH3030392","t":"मूल"},{"s":107,"n":"श्री देवी","rt":"पति","rn":"कोमल सिंह","h":"12","a":81,"g":"महिला","e":"WFH3714508","t":"मूल"},{"s":108,"n":"उमा देवी","rt":"पति","rn":"शिवमंगल सिंह","h":"12","a":60,"g":"महिला","e":"UP/69/340/0669065","t":"मूल"},{"s":109,"n":"दिलीप सिंह","rt":"पिता","rn":"कोमल सिंह","h":"12","a":57,"g":"पुरुष","e":"WFH0339754","t":"मूल"},{"s":110,"n":"सरिता","rt":"पति","rn":"दिलीप कुमार","h":"12","a":53,"g":"महिला","e":"WFH0339853","t":"मूल"},{"s":111,"n":"अजय कुमार","rt":"पिता","rn":"राम रक्षपाल सिंह","h":"12","a":37,"g":"पुरुष","e":"WFH0571398","t":"मूल"},{"s":112,"n":"अवनीश प्रताप सिंह","rt":"पिता","rn":"शिवमंगल सिंह","h":"12","a":34,"g":"पुरुष","e":"WFH2002905","t":"मूल"},{"s":113,"n":"मृदुल कुमार","rt":"पिता","rn":"शिवमंगल सिंह","h":"12","a":31,"g":"पुरुष","e":"WFH1692110","t":"मूल"},{"s":114,"n":"आरती देवी","rt":"पति","rn":"मृदुल कुमार","h":"12","a":29,"g":"महिला","e":"WFH3372679","t":"मूल"},{"s":115,"n":"विनय कुमार","rt":"पिता","rn":"शिवमंगल सिंह","h":"12","a":22,"g":"पुरुष","e":"WFH3609187","t":"मूल"},{"s":116,"n":"विजेन्द्र सिंह","rt":"पिता","rn":"सुजान सिंह","h":"13","a":78,"g":"पुरुष","e":"UP/69/340/0669032","t":"मूल"},{"s":117,"n":"राजेन्द्र सिंह","rt":"पिता","rn":"सुजान सिंह","h":"13","a":71,"g":"पुरुष","e":"UP/69/340/0669033","t":"मूल"},{"s":118,"n":"अनीता देवी","rt":"पति","rn":"लोकेन्द्र सिंह","h":"13","a":54,"g":"महिला","e":"WFH0339994","t":"मूल"},{"s":119,"n":"धर्मेन्द्र सिंह","rt":"पिता","rn":"सुजान सिंह","h":"13","a":53,"g":"पुरुष","e":"UP/69/340/0669036","t":"मूल"},{"s":120,"n":"सुनीलकुमार","rt":"पिता","rn":"विजेन्द्र सिंह","h":"13","a":48,"g":"पुरुष","e":"WFH0339770","t":"मूल"},{"s":121,"n":"नीलम देवी","rt":"पति","rn":"सुनील कुमार","h":"13","a":37,"g":"महिला","e":"WFH3691102","t":"मूल"},{"s":122,"n":"अजीत कुमार","rt":"पिता","rn":"विजेन्द्र सिंह","h":"13","a":36,"g":"पुरुष","e":"WFH3691110","t":"मूल"},{"s":123,"n":"सुरजीत कुमार","rt":"पिता","rn":"विजेन्द्र सिंह","h":"13","a":34,"g":"पुरुष","e":"WFH1593151","t":"मूल"},{"s":124,"n":"अमरजीत","rt":"पिता","rn":"विजेन्द्र सिंह","h":"13","a":32,"g":"पुरुष","e":"WFH2003358","t":"मूल"},{"s":125,"n":"प्रीति देवी","rt":"पति","rn":"अनिल कुमार","h":"13","a":28,"g":"महिला","e":"WFH2915775","t":"मूल"},{"s":126,"n":"अमित कुमार","rt":"पिता","rn":"लोकेंद्र सिंह","h":"13","a":20,"g":"पुरुष","e":"WFH3830346","t":"मूल"},{"s":127,"n":"संदीप कुमार","rt":"पिता","rn":"लोकेंद्र सिंह","h":"13","a":26,"g":"पुरुष","e":"WFH3372687","t":"मूल"},{"s":128,"n":"आशीष","rt":"पिता","rn":"राजेंद्र सिंह","h":"13","a":24,"g":"पुरुष","e":"WFH3610193","t":"मूल"},{"s":129,"n":"साहनी","rt":"पति","rn":"आशीष","h":"13","a":23,"g":"महिला","e":"WFH3558780","t":"मूल"},{"s":130,"n":"शिखा","rt":"पति","rn":"अमरजीत","h":"13","a":22,"g":"महिला","e":"WFH3609484","t":"मूल"},{"s":131,"n":"यूसुफ","rt":"पिता","rn":"याकूब अली खां","h":"14","a":61,"g":"पुरुष","e":"UP/69/340/0669040","t":"मूल"},{"s":132,"n":"हुसना","rt":"पति","rn":"युसुफ","h":"14","a":60,"g":"महिला","e":"UP/69/340/0669041","t":"मूल"},{"s":133,"n":"मुहम्मद इसरार","rt":"पिता","rn":"याकूब अली","h":"14","a":44,"g":"पुरुष","e":"WFH1476860","t":"मूल"},{"s":134,"n":"नाजबी बेगम","rt":"पति","rn":"यूनिस खान","h":"14","a":41,"g":"महिला","e":"WFH0571364","t":"मूल"},{"s":135,"n":"सवाना बेगम","rt":"पति","rn":"इसरार मु.","h":"14","a":41,"g":"महिला","e":"WFH1476886","t":"मूल"},{"s":136,"n":"फातिमा","rt":"पति","rn":"इस्लाम खां","h":"15","a":64,"g":"महिला","e":"DGZ1633544","t":"मूल"},{"s":137,"n":"असीम अब्बास","rt":"पिता","rn":"इस्लाम खान","h":"15","a":31,"g":"पुरुष","e":"WFH2335065","t":"मूल"},{"s":138,"n":"फिरदौस","rt":"पति","rn":"रियासत खां","h":"15","a":29,"g":"महिला","e":"WFH2802460","t":"मूल"},{"s":139,"n":"रफीक मु.","rt":"पिता","rn":"सिकन्दर","h":"16","a":61,"g":"पुरुष","e":"UP/69/340/0669046","t":"मूल"},{"s":140,"n":"अमीरन","rt":"पति","rn":"रफीक मु.","h":"16","a":60,"g":"महिला","e":"UP/69/340/0669047","t":"मूल"},{"s":141,"n":"धन सिंह","rt":"पिता","rn":"कोमल सिंह","h":"16","a":59,"g":"पुरुष","e":"UP/69/340/0669066","t":"मूल"},{"s":142,"n":"शर्मिला","rt":"पति","rn":"घन सिंह","h":"16","a":55,"g":"महिला","e":"WFH1264324","t":"मूल"},{"s":143,"n":"मुहम्मद साविर","rt":"पिता","rn":"रफीक मोहम्मद","h":"16","a":31,"g":"पुरुष","e":"WFH2334696","t":"मूल"},{"s":144,"n":"मुहम्मद साकिर","rt":"पिता","rn":"रफीक मुहम्मद","h":"16","a":31,"g":"पुरुष","e":"WFH2802551","t":"मूल"},{"s":145,"n":"नजमा","rt":"पति","rn":"मुहम्मद साबिर","h":"16","a":27,"g":"महिला","e":"WFH2903607","t":"मूल"},{"s":146,"n":"मुहम्मद ताहिल","rt":"पिता","rn":"रफ़ीक मुहम्मद","h":"16","a":25,"g":"पुरुष","e":"WFH2975217","t":"मूल"},{"s":147,"n":"मुस्कान","rt":"पति","rn":"मुहम्मद साकिर","h":"16","a":23,"g":"महिला","e":"WFH3711066","t":"मूल"},{"s":148,"n":"विसमिल्ला","rt":"पति","rn":"याकुवअली","h":"17","a":96,"g":"महिला","e":"UP/69/340/0669038","t":"मूल"},{"s":149,"n":"मुनीषा","rt":"पति","rn":"गुलामरसुल","h":"17","a":58,"g":"महिला","e":"UP/69/340/0669049","t":"मूल"},{"s":150,"n":"गुलामरसूल","rt":"पिता","rn":"सिकन्दर खां","h":"17","a":58,"g":"पुरुष","e":"UP/69/340/0669048","t":"मूल"},{"s":151,"n":"कविता","rt":"पति","rn":"प्रसुनप्रताप","h":"17","a":48,"g":"महिला","e":"WFH0611400","t":"मूल"},{"s":152,"n":"शबनम डैजी","rt":"पति","rn":"सद्दाम हुसैन","h":"17","a":37,"g":"महिला","e":"WFH3509064","t":"मूल"},{"s":153,"n":"सददामहुसैन","rt":"पिता","rn":"गुलाम रसूल","h":"१७","a":30,"g":"पुरुष","e":"WFH2335586","t":"मूल"},{"s":154,"n":"मुस्ताक अली","rt":"पिता","rn":"गुलाम रसूल","h":"17","a":28,"g":"पुरुष","e":"WFH2802577","t":"मूल"},{"s":155,"n":"अजरूददीन","rt":"पिता","rn":"गुलाम रसूल","h":"17","a":27,"g":"पुरुष","e":"WFH2805356","t":"मूल"},{"s":156,"n":"अर्जनिशा","rt":"पति","rn":"गुलाम रसूल","h":"17","a":27,"g":"महिला","e":"WFH3068905","t":"मूल"},{"s":157,"n":"अमनुद्वीन","rt":"पिता","rn":"गुलाम रसूल","h":"17","a":26,"g":"पुरुष","e":"WFH2805372","t":"मूल"},{"s":158,"n":"जगत सिंह","rt":"पिता","rn":"तिलक","h":"18","a":75,"g":"पुरुष","e":"UP/69/340/0669114","t":"विलोपित"},{"s":159,"n":"शशी कपूर","rt":"पिता","rn":"राजपाल सिंह","h":"18","a":36,"g":"पुरुष","e":"WFH1476910","t":"मूल"},{"s":160,"n":"पंकज दवी","rt":"पति","rn":"रमेश सिंह","h":"19","a":48,"g":"महिला","e":"WFH1264316","t":"मूल"},{"s":161,"n":"महावीर सिंह","rt":"पिता","rn":"तिलक सिंह","h":"20","a":71,"g":"पुरुष","e":"UP/69/340/0669116","t":"मूल"},{"s":162,"n":"वसंती","rt":"पति","rn":"स्माइल खां","h":"20","a":63,"g":"महिला","e":"UP/69/340/0669088","t":"मूल"},{"s":163,"n":"राजकुमारी","rt":"पति","rn":"महावीर सिंह","h":"20","a":57,"g":"महिला","e":"WFH2604957","t":"मूल"},{"s":164,"n":"ब्रज मोहन","rt":"पिता","rn":"सिपाही राम","h":"20","a":37,"g":"पुरुष","e":"WFH0050385","t":"मूल"},{"s":165,"n":"गीता देवी","rt":"पति","rn":"ब्रजमोहन","h":"20","a":36,"g":"महिला","e":"WFH2002913","t":"मूल"},{"s":166,"n":"महेशचन्द्र","rt":"पिता","rn":"तिलक सिंह","h":"21","a":61,"g":"पुरुष","e":"UP/69/340/0669118","t":"मूल"},{"s":167,"n":"प्रतिभाकुमारी","rt":"पति","rn":"बीरेन्द्र सिंह","h":"21","a":33,"g":"महिला","e":"WFH2804656","t":"मूल"},{"s":168,"n":"बीरेन्द्र कुमार","rt":"पिता","rn":"महेशचन्द्र","h":"21","a":30,"g":"पुरुष","e":"WFH2804649","t":"मूल"},{"s":169,"n":"नेपाल सिंह","rt":"पिता","rn":"लाल सिंह","h":"22","a":68,"g":"पुरुष","e":"UP/69/340/0669108","t":"मूल"},{"s":170,"n":"गजेन्द्र सिंह","rt":"पिता","rn":"लाल सिंह","h":"22","a":68,"g":"पुरुष","e":"WFH1264266","t":"मूल"},{"s":171,"n":"कमोदा","rt":"पति","rn":"नैपाल सिंह","h":"22","a":65,"g":"महिला","e":"WFH0571471","t":"मूल"},{"s":172,"n":"सविताकुमारी","rt":"पति","rn":"गजेन्द्र सिंह","h":"22","a":65,"g":"महिला","e":"UP/69/340/0669131","t":"मूल"},{"s":173,"n":"रमेश सिंह","rt":"पिता","rn":"लाल सिंह","h":"22","a":49,"g":"पुरुष","e":"WFH1333228","t":"मूल"},{"s":174,"n":"सूरजपाल सिंह","rt":"पिता","rn":"नैपाल सिंह","h":"22","a":46,"g":"पुरुष","e":"WFH0611673","t":"मूल"},{"s":175,"n":"ममता देवी","rt":"पति","rn":"विजय सिंह","h":"22","a":44,"g":"महिला","e":"WFH0611657","t":"मूल"},{"s":176,"n":"विजय सिंह","rt":"पिता","rn":"लाल सिंह","h":"22","a":44,"g":"पुरुष","e":"WFH0339762","t":"मूल"},{"s":177,"n":"वेवी","rt":"पति","rn":"सूरजपाल","h":"22","a":43,"g":"महिला","e":"WFH0611665","t":"मूल"},{"s":178,"n":"हरेन्द्र सिंह","rt":"पिता","rn":"नेपाल सिंह","h":"22","a":39,"g":"पुरुष","e":"WFH1263946","t":"मूल"},{"s":179,"n":"संजय कुमार","rt":"पिता","rn":"गजेन्द्र सिंह","h":"22","a":38,"g":"पुरुष","e":"WFH1264282","t":"मूल"},{"s":180,"n":"राजीव कुमार","rt":"पिता","rn":"गजेन्द्र सिंह","h":"22","a":37,"g":"पुरुष","e":"WFH0260380","t":"मूल"},{"s":181,"n":"अनुज कुमार","rt":"पिता","rn":"मुकट सिंह","h":"22","a":33,"g":"पुरुष","e":"WFH2003382","t":"मूल"},{"s":182,"n":"सर्वेश कुमारी","rt":"पिता","rn":"गजेन्द्र सिह","h":"22","a":31,"g":"महिला","e":"WFH2335354","t":"मूल"},{"s":183,"n":"करनपाल सिंह","rt":"पिता","rn":"नैपाल सिंह","h":"22","a":31,"g":"पुरुष","e":"WFH2802627","t":"मूल"},{"s":184,"n":"मोहित कुमार","rt":"पिता","rn":"गजेन्द्र सिंह","h":"22","a":30,"g":"पुरुष","e":"WFH2803518","t":"मूल"},{"s":185,"n":"सोनी देवी","rt":"पति","rn":"अनुज कुमार","h":"22","a":30,"g":"महिला","e":"WFH2803559","t":"मूल"},{"s":186,"n":"मनोज कुमार","rt":"पिता","rn":"मुकट सिंह","h":"22","a":28,"g":"पुरुष","e":"WFH2802676","t":"मूल"},{"s":187,"n":"कुमारी बीना","rt":"पिता","rn":"गजेन्द्र सिंह","h":"22","a":27,"g":"महिला","e":"WFH2803492","t":"मूल"},{"s":188,"n":"कहकशा","rt":"पति","rn":"राजीव कुमार","h":"22","a":23,"g":"महिला","e":"WFH3710019","t":"मूल"},{"s":189,"n":"राज कुमार उर्फ रामदास सिंह","rt":"पिता","rn":"भारत सिंह","h":"23","a":61,"g":"पुरुष","e":"UP/69/340/0669125","t":"मूल"},{"s":190,"n":"सत्यकुमार","rt":"पिता","rn":"रामप्रताप सिंह","h":"23","a":57,"g":"पुरुष","e":"UP/69/340/0669126","t":"मूल"},{"s":191,"n":"कुमकुमकुमारी","rt":"पति","rn":"सत्यकुमार","h":"23","a":56,"g":"महिला","e":"UP/69/340/0669127","t":"मूल"},{"s":192,"n":"विजयकुमार","rt":"पिता","rn":"रामप्रताप सिंह","h":"23","a":53,"g":"पुरुष","e":"WFH3691151","t":"मूल"},{"s":193,"n":"राधारानी","rt":"पति","rn":"राज कुमार उर्फरामदास सिंह","h":"23","a":53,"g":"महिला","e":"WFH3691169","t":"मूल"},{"s":194,"n":"सर्वेश","rt":"पति","rn":"कायम सिंह","h":"23","a":51,"g":"महिला","e":"WFH0050328","t":"मूल"},{"s":195,"n":"रूकसाना","rt":"पति","rn":"दलीप खां","h":"23","a":48,"g":"महिला","e":"WFH0339937","t":"मूल"},{"s":196,"n":"इदरीस खां","rt":"पिता","rn":"बाबू खां","h":"23","a":43,"g":"पुरुष","e":"DGZ1633460","t":"मूल"},{"s":197,"n":"सरिता","rt":"पति","rn":"राजीव कुमार","h":"23","a":40,"g":"महिला","e":"WFH3737566","t":"मूल"},{"s":198,"n":"प्रमोद कुमार","rt":"पिता","rn":"मोती लाल","h":"23","a":38,"g":"पुरुष","e":"WFH1264225","t":"मूल"},{"s":199,"n":"इन्दल सिंह","rt":"पिता","rn":"जसवन्त सिंह","h":"23","a":38,"g":"पुरुष","e":"WFH0050344","t":"मूल"},{"s":200,"n":"सोनू","rt":"पिता","rn":"मोती लाल","h":"23","a":37,"g":"पुरुष","e":"WFH1263938","t":"मूल"},{"s":201,"n":"राजीव कुमार","rt":"पिता","rn":"राम रक्ष पाल सिंह","h":"23","a":36,"g":"पुरुष","e":"WFH1333210","t":"मूल"},{"s":202,"n":"प्रशान्त कुमार","rt":"पिता","rn":"चरन सिंह","h":"23","a":36,"g":"पुरुष","e":"WFH1263896","t":"मूल"},{"s":203,"n":"महेन्द्र पाल","rt":"पिता","rn":"प्रेमपाल","h":"23","a":36,"g":"पुरुष","e":"WFH1264209","t":"मूल"},{"s":204,"n":"रेखा","rt":"पति","rn":"इंदल सिंह","h":"23","a":33,"g":"महिला","e":"WFH3710159","t":"मूल"},{"s":205,"n":"गायत्री कुमारी","rt":"पति","rn":"प्रशांत कुमार","h":"23","a":26,"g":"महिला","e":"WFH3563467","t":"मूल"},{"s":206,"n":"शिवांगी चौहान","rt":"पिता","rn":"सत्य कुमार","h":"23","a":24,"g":"महिला","e":"WFH3372695","t":"मूल"},{"s":207,"n":"रक्षपाल सिंह","rt":"पिता","rn":"राम सिंह","h":"24","a":75,"g":"पुरुष","e":"UP/69/340/0669128","t":"मूल"},{"s":208,"n":"सरलाकुमारी","rt":"पति","rn":"रक्षपाल","h":"24","a":71,"g":"महिला","e":"UP/69/340/0669129","t":"मूल"},{"s":209,"n":"समीना बेगम","rt":"पति","rn":"बब्लू खां","h":"24","a":47,"g":"महिला","e":"DGZ1633502","t":"मूल"},{"s":210,"n":"कौशलेन्द्र सिंह","rt":"पिता","rn":"जगत सिंह","h":"24","a":42,"g":"पुरुष","e":"WFH0611889","t":"मूल"},{"s":211,"n":"संजय कुमारी","rt":"पति","rn":"कौशलेन्द्र सिंह","h":"24","a":38,"g":"महिला","e":"WFH0339945","t":"मूल"},{"s":212,"n":"रामलाडिली","rt":"पिता","rn":"रवीन्द्रपताप सिह","h":"24","a":34,"g":"महिला","e":"WFH2335404","t":"मूल"},{"s":213,"n":"यतेन्द्र सिंह","rt":"पिता","rn":"राम सिंह","h":"25","a":68,"g":"पुरुष","e":"UP/69/340/0669143","t":"मूल"},{"s":214,"n":"कुसमा देवी","rt":"पति","rn":"यतेन्द्र सिंह","h":"25","a":65,"g":"महिला","e":"UP/69/340/0669144","t":"मूल"},{"s":215,"n":"धीरज कुमार","rt":"पिता","rn":"यतेन्द्र सिंह","h":"25","a":32,"g":"पुरुष","e":"WFH2334548","t":"मूल"},{"s":216,"n":"नीरज कुमार","rt":"पिता","rn":"यतेन्द्र सिंह","h":"25","a":32,"g":"पुरुष","e":"WFH2168730","t":"मूल"},{"s":217,"n":"प्रदीप कुमार चौहान","rt":"पिता","rn":"यतेन्द्र सिंह","h":"25","a":30,"g":"पुरुष","e":"WFH2903557","t":"मूल"},{"s":218,"n":"रामा","rt":"पति","rn":"अतुल कुमार","h":"25","a":29,"g":"महिला","e":"WFH3609328","t":"मूल"},{"s":219,"n":"रागिनी","rt":"पति","rn":"धीरज कुमार","h":"25","a":27,"g":"महिला","e":"WFH2903615","t":"मूल"},{"s":220,"n":"किशन चौहान","rt":"पिता","rn":"यतेन्द्र सिंह","h":"25","a":27,"g":"पुरुष","e":"WFH2903623","t":"मूल"},{"s":221,"n":"आशीष चौहान","rt":"पिता","rn":"प्रमोद चौहान","h":"25","a":23,"g":"पुरुष","e":"WFH3609062","t":"मूल"},{"s":222,"n":"अतुल कुमार","rt":"पिता","rn":"प्रमोद कुमार","h":"25","a":22,"g":"पुरुष","e":"WFH3609252","t":"मूल"},{"s":223,"n":"शान्ति देवी","rt":"पति","rn":"गंगा सिंह","h":"26","a":75,"g":"महिला","e":"UP/69/340/0669137","t":"मूल"},{"s":224,"n":"चन्द्रप्रकाश","rt":"पिता","rn":"प्रीतम सिंह","h":"26","a":60,"g":"पुरुष","e":"UP/69/340/0669138","t":"मूल"},{"s":225,"n":"सीमाकुमारी","rt":"पति","rn":"चन्द्रप्रकाश सिंह","h":"26","a":56,"g":"महिला","e":"UP/69/340/0669139","t":"मूल"},{"s":226,"n":"मंगल सिंह","rt":"पिता","rn":"रामपूत सिंह","h":"26","a":55,"g":"पुरुष","e":"UP/69/340/0669145","t":"मूल"},{"s":227,"n":"प्रमोदकुमार","rt":"पिता","rn":"रामपूत सिंह","h":"26","a":49,"g":"पुरुष","e":"UP/69/340/0669146","t":"मूल"},{"s":228,"n":"नाजमा बेगम","rt":"पति","rn":"सलीम खा","h":"26","a":44,"g":"महिला","e":"WFH0339838","t":"मूल"},{"s":229,"n":"समीना बेगम","rt":"पति","rn":"अफजल खा","h":"26","a":44,"g":"महिला","e":"WFH0571463","t":"मूल"},{"s":230,"n":"रूबी बेगम","rt":"पति","rn":"इन्हीश खा","h":"26","a":40,"g":"महिला","e":"WFH0339887","t":"मूल"},{"s":231,"n":"फईयाज खा","rt":"पिता","rn":"इस्माइल","h":"26","a":38,"g":"पुरुष","e":"WFH0611350","t":"मूल"},{"s":232,"n":"बृजेश कुमार","rt":"पिता","rn":"पूरन सिंह","h":"26","a":36,"g":"पुरुष","e":"WFH0611616","t":"मूल"},{"s":233,"n":"अकील खा","rt":"पिता","rn":"पूनिस खा","h":"26","a":36,"g":"पुरुष","e":"WFH0050310","t":"मूल"},{"s":234,"n":"प्रशान्त चौहान","rt":"पिता","rn":"चन्द्रप्रकाश","h":"26","a":30,"g":"पुरुष","e":"WFH2803583","t":"मूल"},{"s":235,"n":"प्रशान्त कुमार","rt":"पिता","rn":"मंगल सिंह","h":"26","a":27,"g":"पुरुष","e":"WFH2805422","t":"मूल"},{"s":236,"n":"यासमीन","rt":"पति","rn":"फय्याज","h":"26","a":26,"g":"महिला","e":"WFH2915783","t":"मूल"},{"s":237,"n":"कुशमा देवी","rt":"पति","rn":"राजेन्द्र सिंह","h":"28","a":75,"g":"महिला","e":"UP/69/340/0669135","t":"मूल"},{"s":238,"n":"राजेन्द्र सिंह","rt":"पिता","rn":"गंगा सिंह","h":"28","a":51,"g":"पुरुष","e":"UP/69/340/0669134","t":"मूल"},{"s":239,"n":"सत्यप्रकाश","rt":"पिता","rn":"महावीर सिंह","h":"28","a":46,"g":"पुरुष","e":"WFH0339739","t":"मूल"},{"s":240,"n":"रानी देवी","rt":"पति","rn":"सत्यप्रकाश","h":"28","a":42,"g":"महिला","e":"WFH2003416","t":"मूल"},{"s":241,"n":"नीलेश प्रताप","rt":"पिता","rn":"राजेन्द्र सिंह","h":"28","a":34,"g":"पुरुष","e":"WFH2003408","t":"मूल"},{"s":242,"n":"जयप्रकाश","rt":"पिता","rn":"राजेन्द्र सिंह","h":"28","a":29,"g":"पुरुष","e":"WFH2804011","t":"मूल"},{"s":243,"n":"आरती","rt":"पति","rn":"नीलेश प्रताप","h":"28","a":28,"g":"महिला","e":"WFH3848819","t":"मूल"},{"s":244,"n":"नीलम","rt":"पति","rn":"जयप्रकाश","h":"28","a":27,"g":"महिला","e":"WFH2903565","t":"मूल"},{"s":245,"n":"श्यामवीर","rt":"पिता","rn":"गंगा सिंह","h":"29","a":73,"g":"पुरुष","e":"UP/69/340/0669136","t":"मूल"},{"s":246,"n":"भूपेन्द्र सिंह","rt":"पिता","rn":"श्यामवीर सिंह","h":"29","a":32,"g":"पुरुष","e":"WFH2168755","t":"मूल"},{"s":247,"n":"पूजा देवी","rt":"पति","rn":"भूपेन्द्र सिंह","h":"29","a":31,"g":"महिला","e":"WFH2804045","t":"मूल"},{"s":248,"n":"सीलेन्द्र सिंह","rt":"पिता","rn":"श्यामवीर सिंह","h":"29","a":30,"g":"पुरुष","e":"WFH3816105","t":"मूल"},{"s":249,"n":"अलका गौर","rt":"पति","rn":"सीलेन्द्र सिंह","h":"29","a":25,"g":"महिला","e":"WFH3816279","t":"मूल"},{"s":250,"n":"कुसमा देवी","rt":"पति","rn":"भगरपाल सिंह","h":"30","a":83,"g":"महिला","e":"WFH1264258","t":"मूल"},{"s":251,"n":"देबेन्द्र सिंह","rt":"पिता","rn":"भगरपाल सिंह","h":"30","a":55,"g":"पुरुष","e":"UP/69/340/0669141","t":"मूल"},{"s":252,"n":"नीरज देवी","rt":"पति","rn":"देवेन्द्र सिंह","h":"30","a":54,"g":"महिला","e":"WFH3859139","t":"मूल"},{"s":253,"n":"आशा देवी","rt":"पति","rn":"अजय चौहान","h":"30","a":38,"g":"महिला","e":"WFH2804078","t":"मूल"},{"s":254,"n":"अंजली","rt":"पति","rn":"सुमित चौहान","h":"30","a":28,"g":"महिला","e":"WFH3712924","t":"मूल"},{"s":255,"n":"सुमित चौहान","rt":"पिता","rn":"देवेंद्र सिंह चौहान","h":"30","a":25,"g":"पुरुष","e":"WFH3712668","t":"मूल"},{"s":256,"n":"सोनिया","rt":"पिता","rn":"देवेंद्र सिंह","h":"30","a":22,"g":"महिला","e":"WFH3848876","t":"मूल"},{"s":257,"n":"मिथिलेशकुमारी","rt":"पति","rn":"कमल सिंह","h":"31","a":63,"g":"महिला","e":"UP/69/340/0669152","t":"मूल"},{"s":258,"n":"मुकेश चौहान","rt":"पिता","rn":"कमल सिंह","h":"31","a":35,"g":"पुरुष","e":"WFH2802833","t":"मूल"},{"s":259,"n":"अन्जली चौहान","rt":"पति","rn":"मुकेश चौहान","h":"31","a":32,"g":"महिला","e":"WFH2802791","t":"मूल"},{"s":260,"n":"शैलेन्द्र प्रता सिंह","rt":"पिता","rn":"रक्ष पाल सिंह","h":"32","a":55,"g":"पुरुष","e":"WFH0260372","t":"मूल"},{"s":261,"n":"सुधीर सिंह","rt":"पिता","rn":"अतर सिंह","h":"32","a":50,"g":"पुरुष","e":"WFH1476977","t":"मूल"},{"s":262,"n":"आशा","rt":"पति","rn":"सुधीर सिंह","h":"32","a":48,"g":"महिला","e":"WFH0611772","t":"मूल"},{"s":263,"n":"सुनीता देवी","rt":"पति","rn":"शैलेन्द्र प्रताप सिंह","h":"32","a":37,"g":"महिला","e":"WFH2802874","t":"मूल"},{"s":264,"n":"तान्या","rt":"पिता","rn":"सुधीर चौहान","h":"32","a":25,"g":"महिला","e":"WFH3372703","t":"मूल"},{"s":265,"n":"श्याम सिंह","rt":"पिता","rn":"नेम सिंह","h":"33","a":81,"g":"पुरुष","e":"UP/69/340/0669170","t":"मूल"},{"s":266,"n":"पार्वती","rt":"पति","rn":"श्याम सिंह","h":"33","a":78,"g":"महिला","e":"UP/69/340/0669171","t":"मूल"},{"s":267,"n":"यादवेन्द्र सिंह","rt":"पिता","rn":"श्याम सिंह","h":"33","a":53,"g":"पुरुष","e":"UP/69/340/0669172","t":"मूल"},{"s":268,"n":"शरद राठौर","rt":"पति","rn":"राकेश चन्द्र","h":"33","a":52,"g":"महिला","e":"WFH1692102","t":"मूल"},{"s":269,"n":"किशन सिंह चौहान","rt":"पिता","rn":"श्याम सिंह","h":"33","a":46,"g":"पुरुष","e":"WFH2804169","t":"मूल"},{"s":270,"n":"धीरेन्द्र सिंह","rt":"पिता","rn":"गजेन्द्र सिंह","h":"33","a":41,"g":"पुरुष","e":"WFH0611681","t":"मूल"},{"s":271,"n":"कुमारी निक्की","rt":"पिता","rn":"यादवेंद्र सिंह","h":"33","a":25,"g":"महिला","e":"WFH3061835","t":"मूल"},{"s":272,"n":"नैना","rt":"पिता","rn":"यादवेंद्र सिंह","h":"33","a":23,"g":"महिला","e":"WFH3372711","t":"मूल"},{"s":273,"n":"सुरेन्द्र सिंह","rt":"पिता","rn":"नेम सिंह","h":"35","a":65,"g":"पुरुष","e":"UP/69/340/0669163","t":"मूल"},{"s":274,"n":"मिथिलेश","rt":"पति","rn":"सुरेनन्द्र सिंह","h":"35","a":63,"g":"महिला","e":"UP/69/340/0669164","t":"मूल"},{"s":275,"n":"अजय कुमार","rt":"पिता","rn":"भंमर पाल सिंह","h":"35","a":43,"g":"पुरुष","e":"WFH0611343","t":"मूल"},{"s":276,"n":"प्रीती देवी","rt":"पति","rn":"सचिन कुमार","h":"35","a":38,"g":"महिला","e":"WFH1692094","t":"मूल"},{"s":277,"n":"सचिन कुमार","rt":"पिता","rn":"सुरेन्द्र सिंह","h":"35","a":35,"g":"पुरुष","e":"WFH2002897","t":"मूल"},{"s":278,"n":"वन्टी","rt":"पिता","rn":"सुरेन्द्र सिंह","h":"35","a":34,"g":"पुरुष","e":"WFH2802924","t":"मूल"},{"s":279,"n":"कल्पना देवी","rt":"पति","rn":"बन्टी","h":"35","a":34,"g":"महिला","e":"WFH2003465","t":"मूल"},{"s":280,"n":"प्रेम सिंह","rt":"पिता","rn":"महीपाल सिंह","h":"36","a":60,"g":"पुरुष","e":"UP/69/340/0669167","t":"मूल"},{"s":281,"n":"प्रवेश देवी","rt":"पति","rn":"प्रेम सिंह","h":"36","a":58,"g":"महिला","e":"UP/69/340/0669168","t":"मूल"},{"s":282,"n":"साधना","rt":"पति","rn":"मंगल सिंह","h":"36","a":51,"g":"महिला","e":"WFH0339978","t":"मूल"},{"s":283,"n":"दीनेन्द्र प्रताप सिंह","rt":"पिता","rn":"महीपाल सिंह","h":"36","a":47,"g":"पुरुष","e":"UP/69/340/0669169","t":"मूल"},{"s":284,"n":"निर्मला","rt":"पति","rn":"प्रमोद कुमार","h":"36","a":45,"g":"महिला","e":"WFH1264241","t":"मूल"},{"s":285,"n":"सुनील कुमार","rt":"पिता","rn":"नाहर सिंह","h":"36","a":41,"g":"पुरुष","e":"DGZ2813095","t":"मूल"},{"s":286,"n":"रामकन्या","rt":"पति","rn":"सुनील कुमार","h":"३६","a":31,"g":"महिला","e":"WFH2473890","t":"मूल"},{"s":287,"n":"सुरजीत सिंह","rt":"पिता","rn":"प्रेम सिंह","h":"36","a":26,"g":"पुरुष","e":"WFH2972198","t":"मूल"},{"s":288,"n":"अभय प्रताप","rt":"पिता","rn":"दीनेंद्र प्रताप सिंह","h":"36","a":22,"g":"पुरुष","e":"WFH3645686","t":"मूल"},{"s":289,"n":"ओमवीर सिंह","rt":"पिता","rn":"रनवीर सिंह","h":"37","a":63,"g":"पुरुष","e":"UP/69/340/0669154","t":"मूल"},{"s":290,"n":"कमलेश्वर चौहान","rt":"पिता","rn":"रनवीर सिंह","h":"37","a":62,"g":"पुरुष","e":"UP/69/340/0669148","t":"मूल"},{"s":291,"n":"सुशीला देवी","rt":"पति","rn":"कमलेशकुमार","h":"37","a":61,"g":"महिला","e":"UP/69/340/0669149","t":"मूल"},{"s":292,"n":"रामप्यारी","rt":"पति","rn":"ओमवीर सिंह","h":"37","a":61,"g":"महिला","e":"UP/69/340/0669155","t":"मूल"},{"s":293,"n":"विमलेश्वर सिंह","rt":"पिता","rn":"रनवीर सिंह","h":"37","a":53,"g":"पुरुष","e":"UP/69/340/0669156","t":"मूल"},{"s":294,"n":"सीमा देवी","rt":"पति","rn":"विमलेश्वर सिंह","h":"37","a":51,"g":"महिला","e":"WFH0339861","t":"मूल"},{"s":295,"n":"राहुल चौहान","rt":"पिता","rn":"ओमवीर सिंह","h":"37","a":37,"g":"पुरुष","e":"WFH0611848","t":"मूल"},{"s":296,"n":"अजय चौहान","rt":"पिता","rn":"ओमवीर सिंह","h":"37","a":31,"g":"पुरुष","e":"WFH2335115","t":"मूल"},{"s":297,"n":"नम्रता देवी","rt":"पति","rn":"राहुल चौहान","h":"37","a":31,"g":"महिला","e":"WFH2802965","t":"मूल"},{"s":298,"n":"पंकज चौहान","rt":"पिता","rn":"कमलेश्वर चौहान","h":"37","a":29,"g":"पुरुष","e":"WFH2802981","t":"मूल"},{"s":299,"n":"अभिषेक चौहान","rt":"पिता","rn":"विमलेश्वर सिंह","h":"37","a":27,"g":"पुरुष","e":"WFH2802940","t":"मूल"},{"s":300,"n":"वीरेन्द्र सिंह","rt":"पिता","rn":"कप्तान सिंह","h":"38","a":52,"g":"पुरुष","e":"UP/69/340/0669160","t":"मूल"},{"s":301,"n":"अवधेश कुमार","rt":"पिता","rn":"कमलेश कुमार","h":"38","a":41,"g":"पुरुष","e":"WFH0611871","t":"मूल"},{"s":302,"n":"रघुराज सिंह","rt":"पिता","rn":"कप्तान सिंह","h":"38","a":39,"g":"पुरुष","e":"WFH2003499","t":"मूल"},{"s":303,"n":"कविता","rt":"पति","rn":"रघुराज सिंह","h":"38","a":36,"g":"महिला","e":"WFH2003507","t":"मूल"},{"s":304,"n":"नरेन्द्र सिंह","rt":"पिता","rn":"कप्तान सिंह","h":"38","a":35,"g":"पुरुष","e":"WFH1692128","t":"मूल"},{"s":305,"n":"अकिंत","rt":"पिता","rn":"ओमवीर","h":"38","a":34,"g":"पुरुष","e":"WFH2003481","t":"मूल"},{"s":306,"n":"दीपक","rt":"पिता","rn":"कमलेश","h":"38","a":33,"g":"पुरुष","e":"WFH2003473","t":"मूल"},{"s":307,"n":"अर्चना","rt":"पति","rn":"अवधेश","h":"38","a":33,"g":"महिला","e":"WFH2168771","t":"मूल"},{"s":308,"n":"हरिपाल सिंह","rt":"पिता","rn":"मुन्शीलाल","h":"39","a":49,"g":"पुरुष","e":"WFH0339911","t":"मूल"},{"s":309,"n":"देशराज सिंह","rt":"पिता","rn":"कमल सिंह","h":"39","a":41,"g":"पुरुष","e":"WFH0611640","t":"मूल"},{"s":310,"n":"बन्दना","rt":"पति","rn":"देशराज सिंह","h":"39","a":33,"g":"महिला","e":"WFH2804086","t":"मूल"},{"s":311,"n":"राकेश","rt":"पिता","rn":"नेत्रपाल","h":"40","a":61,"g":"पुरुष","e":"UP/69/340/0669011","t":"मूल"},{"s":312,"n":"कुशमा","rt":"पति","rn":"जगदीश","h":"40","a":57,"g":"महिला","e":"UP/69/340/0669007","t":"मूल"},{"s":313,"n":"सतीश","rt":"पिता","rn":"नेत्रपाल","h":"40","a":55,"g":"पुरुष","e":"UP/69/340/0669008","t":"मूल"},{"s":314,"n":"मिथिलेश","rt":"पति","rn":"सतीशचन्द्र","h":"40","a":53,"g":"महिला","e":"UP/69/340/0669009","t":"मूल"},{"s":315,"n":"वीरेन्द्र सिंह","rt":"पिता","rn":"नेत्रपाल","h":"40","a":49,"g":"पुरुष","e":"UP/69/340/0669012","t":"मूल"},{"s":316,"n":"सत्येन्द्र कुमार","rt":"पिता","rn":"नेत्रपाल","h":"40","a":42,"g":"पुरुष","e":"WFH0611558","t":"मूल"},{"s":317,"n":"विनीता","rt":"पति","rn":"सत्येन्द्र कुमार","h":"40","a":40,"g":"महिला","e":"WFH0611780","t":"मूल"},{"s":318,"n":"राधेश्याम","rt":"पिता","rn":"राकेश","h":"40","a":39,"g":"पुरुष","e":"WFH0339986","t":"मूल"},{"s":319,"n":"धनश्याम","rt":"पिता","rn":"राकेश","h":"40","a":39,"g":"पुरुष","e":"WFH2568319","t":"मूल"},{"s":320,"n":"सन्तोषी","rt":"पति","rn":"ऋषि कुमार","h":"40","a":35,"g":"महिला","e":"WFH2604924","t":"मूल"},{"s":321,"n":"रिषी कुमार","rt":"पिता","rn":"जगदीश चन्द्र","h":"40","a":32,"g":"पुरुष","e":"WFH2568251","t":"मूल"},{"s":322,"n":"अनीता","rt":"पति","rn":"राधेश्याम","h":"40","a":31,"g":"महिला","e":"WFH2568335","t":"मूल"},{"s":323,"n":"अन्शुल","rt":"पिता","rn":"सतीश","h":"40","a":29,"g":"पुरुष","e":"WFH2500411","t":"मूल"},{"s":324,"n":"रेखा देवी","rt":"पति","rn":"अशुंल","h":"40","a":28,"g":"महिला","e":"WFH2903516","t":"मूल"},{"s":325,"n":"ओमकार","rt":"पिता","rn":"सतीश चंद्र","h":"40","a":27,"g":"पुरुष","e":"WFH2972206","t":"मूल"},{"s":326,"n":"विष्णु दयाल","rt":"पिता","rn":"सतीश चंद्र","h":"40","a":26,"g":"पुरुष","e":"WFH3609096","t":"मूल"},{"s":327,"n":"संगीता","rt":"पिता","rn":"जगदीश सिंह","h":"40","a":25,"g":"महिला","e":"WFH2972214","t":"मूल"},{"s":328,"n":"लक्ष्मी विनोद कश्यप","rt":"पति","rn":"विष्णु दयाल","h":"40","a":22,"g":"महिला","e":"WFH3559812","t":"मूल"},{"s":329,"n":"उषा कुमारी","rt":"पिता","rn":"सतेंद्र सिंह","h":"40","a":22,"g":"महिला","e":"WFH3711090","t":"मूल"},{"s":330,"n":"पूनम","rt":"पति","rn":"गोविन्द सिंह","h":"41","a":55,"g":"महिला","e":"WFH0571455","t":"मूल"},{"s":331,"n":"गोविंद सिंह","rt":"पिता","rn":"कप्तान सिंह","h":"41","a":52,"g":"पुरुष","e":"WFH3655461","t":"मूल"},{"s":332,"n":"रवि कुमार","rt":"पिता","rn":"कप्तान सिंह","h":"41","a":42,"g":"पुरुष","e":"WFH1476985","t":"मूल"},{"s":333,"n":"संध्या","rt":"पति","rn":"रवी कुमार","h":"41","a":36,"g":"महिला","e":"WFH2003515","t":"मूल"},{"s":334,"n":"शिवम","rt":"पिता","rn":"गोविंद सिंह","h":"41","a":22,"g":"पुरुष","e":"WFH3452836","t":"मूल"},{"s":335,"n":"कुमारी रोशनी","rt":"पिता","rn":"गोविंद सिंह","h":"41","a":19,"g":"महिला","e":"WFH3830452","t":"मूल"},{"s":336,"n":"महारानी","rt":"पति","rn":"रतन सिंह","h":"42","a":75,"g":"महिला","e":"UP/69/340/0669014","t":"मूल"},{"s":337,"n":"प्रमोद","rt":"पिता","rn":"रतन सिंह","h":"42","a":53,"g":"पुरुष","e":"WFH0611830","t":"मूल"},{"s":338,"n":"उषा देवी","rt":"पति","rn":"अशोक कुमार","h":"42","a":37,"g":"महिला","e":"WFH1264050","t":"मूल"},{"s":339,"n":"मोहन सिंह","rt":"पिता","rn":"साधुराम","h":"43","a":47,"g":"पुरुष","e":"UP/69/340/0669017","t":"मूल"},{"s":340,"n":"रंजना देवी","rt":"पति","rn":"दीनेन्द्र प्रताप सिंह","h":"43","a":45,"g":"महिला","e":"WFH0611863","t":"मूल"},{"s":341,"n":"विकास कुमार","rt":"पिता","rn":"मोहन सिंह","h":"43","a":21,"g":"पुरुष","e":"WFH3711587","t":"मूल"},{"s":342,"n":"अमन कुमार","rt":"पिता","rn":"मोहन सिंह","h":"43","a":19,"g":"पुरुष","e":"WFH3848926","t":"मूल"},{"s":343,"n":"कल्लू","rt":"पिता","rn":"भागी लाल","h":"44","a":66,"g":"पुरुष","e":"UP/69/340/0669020","t":"मूल"},{"s":344,"n":"राकेश चन्द्र","rt":"पिता","rn":"श्याम सिंह","h":"44","a":58,"g":"पुरुष","e":"WFH0260364","t":"मूल"},{"s":345,"n":"सीमा देवी","rt":"पति","rn":"यादवेन्द्र सिंह","h":"44","a":49,"g":"महिला","e":"WFH1477009","t":"मूल"},{"s":346,"n":"रेनू","rt":"पति","rn":"किशन सिंह","h":"44","a":38,"g":"महिला","e":"WFH1477017","t":"मूल"},{"s":347,"n":"प्रिन्स चौहान","rt":"पिता","rn":"राकेश चन्द्र","h":"44","a":28,"g":"पुरुष","e":"WFH2804193","t":"मूल"},{"s":348,"n":"अमन चौहान","rt":"पिता","rn":"यादवेन्द्र सिंह","h":"44","a":25,"g":"पुरुष","e":"WFH2972222","t":"मूल"},{"s":349,"n":"नेहा","rt":"पति","rn":"अमन चौहान","h":"44","a":20,"g":"महिला","e":"WFH3646213","t":"मूल"},{"s":350,"n":"सरोज देवी","rt":"पति","rn":"निहाल सिंह","h":"45","a":70,"g":"महिला","e":"UP/69/340/0669023","t":"मूल"},{"s":351,"n":"राजेन्द्र प्रताप","rt":"पिता","rn":"राम प्रसाद","h":"45","a":47,"g":"पुरुष","e":"DGZ2812907","t":"मूल"},{"s":352,"n":"दिनेश चन्द्र","rt":"पिता","rn":"कोमल सिंह","h":"45","a":42,"g":"पुरुष","e":"WFH1360973","t":"मूल"},{"s":353,"n":"रेनू","rt":"पति","rn":"दिनेश चन्द्र","h":"45","a":39,"g":"महिला","e":"WFH2002814","t":"मूल"},{"s":354,"n":"विजय पाल","rt":"पिता","rn":"निहाल सिंह","h":"45","a":36,"g":"पुरुष","e":"WFH3691201","t":"मूल"},{"s":355,"n":"रूवी देवी","rt":"पति","rn":"विजपाल सिंह","h":"45","a":35,"g":"महिला","e":"WFH3691219","t":"मूल"},{"s":356,"n":"रामलली","rt":"पति","rn":"राजेन्द्रप्रताप सिह","h":"45","a":34,"g":"महिला","e":"WFH2335339","t":"मूल"},{"s":357,"n":"सावित्री","rt":"पति","rn":"पूरन सिंह","h":"46","a":63,"g":"महिला","e":"UP/69/340/0669025","t":"मूल"},{"s":358,"n":"अहिवरन सिंह","rt":"पिता","rn":"नाहर सिंह","h":"46","a":45,"g":"पुरुष","e":"WFH1477025","t":"मूल"},{"s":359,"n":"श्यामपाल सिंह","rt":"पिता","rn":"नाहर सिंह","h":"46","a":43,"g":"पुरुष","e":"DGZ2812881","t":"मूल"},{"s":360,"n":"प्रभा देवी","rt":"पति","rn":"कमलेश","h":"46","a":43,"g":"महिला","e":"DGZ2813137","t":"मूल"},{"s":361,"n":"प्रीती देवी","rt":"पति","rn":"राजीव सिंह","h":"46","a":40,"g":"महिला","e":"WFH0611566","t":"मूल"},{"s":362,"n":"पिन्की","rt":"पति","rn":"अहिवरन सिंह","h":"46","a":38,"g":"महिला","e":"WFH1692045","t":"मूल"},{"s":363,"n":"राजन सिंह","rt":"पिता","rn":"पूरन सिंह","h":"46","a":34,"g":"पुरुष","e":"WFH0260349","t":"मूल"},{"s":364,"n":"सुलेखा","rt":"पति","rn":"श्याम पाल सिंह","h":"46","a":33,"g":"महिला","e":"WFH1692029","t":"मूल"},{"s":365,"n":"प्रीती देवी","rt":"पति","rn":"राजू","h":"46","a":33,"g":"महिला","e":"WFH2003168","t":"मूल"},{"s":366,"n":"मुन्नी चौहान","rt":"पिता","rn":"पूरन सिंह","h":"46","a":27,"g":"महिला","e":"WFH2803005","t":"मूल"},{"s":367,"n":"रामपाल सिंह","rt":"पिता","rn":"शिवराज सिंह","h":"47","a":67,"g":"पुरुष","e":"UP/69/340/0669026","t":"मूल"},{"s":368,"n":"मिथिलेश","rt":"पति","rn":"रामपाल सिंह","h":"47","a":66,"g":"महिला","e":"UP/69/340/0669027","t":"मूल"},{"s":369,"n":"कुलदीप सिंह","rt":"पिता","rn":"रामपाल सिंह","h":"47","a":37,"g":"पुरुष","e":"WFH1477033","t":"मूल"},{"s":370,"n":"गुजा कुमारी","rt":"पति","rn":"कुलदीप","h":"47","a":37,"g":"महिला","e":"WFH3691094","t":"मूल"},{"s":371,"n":"प्रेमवीर","rt":"पिता","rn":"गोरेलाल","h":"48","a":37,"g":"पुरुष","e":"WFH0260315","t":"मूल"},{"s":372,"n":"राजकुमार","rt":"पिता","rn":"नरायन","h":"49","a":73,"g":"पुरुष","e":"DGZ2813343","t":"मूल"},{"s":373,"n":"चन्द्रवती","rt":"पति","rn":"राजकुमार","h":"49","a":71,"g":"महिला","e":"DGZ2813079","t":"मूल"},{"s":374,"n":"रुस्तम","rt":"पिता","rn":"नेकराम","h":"49","a":67,"g":"पुरुष","e":"DGZ2812915","t":"मूल"},{"s":375,"n":"शकुन्तला दवी","rt":"पिता","rn":"रुस्तम","h":"49","a":65,"g":"पुरुष","e":"DGZ2812923","t":"मूल"},{"s":376,"n":"राजेश कुमार","rt":"पिता","rn":"नवाब सिंह","h":"49","a":41,"g":"पुरुष","e":"DGZ2813384","t":"मूल"},{"s":377,"n":"प्रेमलता","rt":"पति","rn":"राजेश कुमार","h":"49","a":28,"g":"महिला","e":"WFH3847506","t":"मूल"},{"s":378,"n":"श्यामवीर सिंह","rt":"पिता","rn":"अमर सिंह","h":"49","a":27,"g":"पुरुष","e":"WFH3030343","t":"मूल"},{"s":379,"n":"हेमंत","rt":"पिता","rn":"रुस्तम सिंह","h":"49","a":24,"g":"पुरुष","e":"WFH2804201","t":"मूल"},{"s":380,"n":"कुमरपाल","rt":"पिता","rn":"नरायन","h":"50","a":66,"g":"पुरुष","e":"UP/69/340/0669229","t":"मूल"},{"s":381,"n":"राजीव कुमार","rt":"पिता","rn":"कुमर पाल","h":"50","a":62,"g":"पुरुष","e":"WFH2003069","t":"मूल"},{"s":382,"n":"महा देवी","rt":"पति","rn":"तालेवर","h":"51","a":73,"g":"महिला","e":"UP/69/340/0669228","t":"मूल"},{"s":383,"n":"सोनवीर","rt":"पिता","rn":"तालेवर","h":"51","a":33,"g":"पुरुष","e":"WFH2334597","t":"मूल"},{"s":384,"n":"वीरेन्द्र कुमार","rt":"पिता","rn":"तालेवर सिंह","h":"51","a":33,"g":"पुरुष","e":"WFH2168789","t":"मूल"},{"s":385,"n":"गायत्री देवी","rt":"पति","rn":"सोनवीर सिंह","h":"51","a":30,"g":"महिला","e":"WFH2903524","t":"मूल"},{"s":386,"n":"जैमन्ती","rt":"पति","rn":"अनोखे लाल","h":"52","a":72,"g":"महिला","e":"DGZ1633916","t":"मूल"},{"s":387,"n":"मोती लाल","rt":"पिता","rn":"कुमरसेन","h":"53","a":68,"g":"पुरुष","e":"UP/69/340/0669223","t":"मूल"},{"s":388,"n":"केशवती","rt":"पति","rn":"मोती लाल","h":"53","a":66,"g":"महिला","e":"UP/69/340/0669224","t":"मूल"},{"s":389,"n":"जानकीप्रसाद","rt":"पिता","rn":"कुमरसेन","h":"53","a":63,"g":"पुरुष","e":"UP/69/340/0669225","t":"मूल"},{"s":390,"n":"जसवन्त","rt":"पिता","rn":"नाथुराम","h":"53","a":62,"g":"पुरुष","e":"UP/69/340/0669222","t":"मूल"},{"s":391,"n":"राजवती","rt":"पति","rn":"राकेश","h":"53","a":50,"g":"महिला","e":"WFH0571356","t":"मूल"},{"s":392,"n":"अशोम कुमार","rt":"पिता","rn":"हरिश्चन्द्र","h":"53","a":46,"g":"पुरुष","e":"DGZ2813194","t":"मूल"},{"s":393,"n":"संतोशी","rt":"पति","rn":"हुकुम सिंह","h":"53","a":46,"g":"महिला","e":"DGZ2813061","t":"मूल"},{"s":394,"n":"साहव सिंह","rt":"पिता","rn":"जसवन्त सिंह","h":"53","a":30,"g":"पुरुष","e":"WFH2568210","t":"मूल"},{"s":395,"n":"पुष्पा देवी","rt":"पति","rn":"साहब सिंह","h":"53","a":27,"g":"महिला","e":"WFH2903532","t":"मूल"},{"s":396,"n":"निशा","rt":"पति","rn":"अजय कुमार","h":"53","a":26,"g":"महिला","e":"WFH3609732","t":"मूल"},{"s":397,"n":"अजय कुमार","rt":"पिता","rn":"अशोक कुमार","h":"53","a":22,"g":"पुरुष","e":"WFH2334282","t":"मूल"},{"s":398,"n":"विपिन कुमार","rt":"पिता","rn":"विद्याराम","h":"54","a":38,"g":"पुरुष","e":"WFH3713278","t":"मूल"},{"s":399,"n":"खुशबू","rt":"पिता","rn":"विपिन कुमार","h":"54","a":30,"g":"महिला","e":"WFH2804706","t":"मूल"},{"s":400,"n":"रीता देवी","rt":"पति","rn":"रंजनेश कुमार","h":"55","a":43,"g":"महिला","e":"WFH0340026","t":"मूल"},{"s":401,"n":"अशोक कुमार","rt":"पिता","rn":"श्याम सिंह","h":"55","a":40,"g":"पुरुष","e":"WFH2804227","t":"मूल"},{"s":402,"n":"विनोदकुमार","rt":"पिता","rn":"चूनामन","h":"56","a":57,"g":"पुरुष","e":"UP/69/340/0669220","t":"मूल"},{"s":403,"n":"मालती देवी","rt":"पति","rn":"घनश्याम","h":"56","a":38,"g":"महिला","e":"WFH1477058","t":"मूल"},{"s":404,"n":"चन्द्रभान","rt":"पिता","rn":"चूरामन","h":"56","a":37,"g":"पुरुष","e":"WFH0571323","t":"मूल"},{"s":405,"n":"अनीता देवी","rt":"पति","rn":"चन्द्रभान","h":"56","a":34,"g":"महिला","e":"WFH2002921","t":"मूल"},{"s":406,"n":"मुन्नी देवी","rt":"पति","rn":"मुन्ना लाल","h":"59","a":68,"g":"महिला","e":"UP/69/340/0669211","t":"मूल"},{"s":407,"n":"ब्रजेश कुमार","rt":"पिता","rn":"मुन्नालाल","h":"59","a":41,"g":"पुरुष","e":"DGZ1633668","t":"मूल"},{"s":408,"n":"अर्चना देवी","rt":"पति","rn":"बृजेश कुमार","h":"59","a":33,"g":"महिला","e":"WFH2002855","t":"मूल"},{"s":409,"n":"ज्ञान देवी","rt":"पति","rn":"जिलेदार सिंह","h":"61","a":66,"g":"महिला","e":"WFH0260331","t":"मूल"},{"s":410,"n":"वीना देवी","rt":"पति","rn":"रोहन सिंह","h":"61","a":51,"g":"महिला","e":"WFH0571307","t":"मूल"},{"s":411,"n":"पानदेवी","rt":"पति","rn":"बीरेन्द्र प्रतापसिंह","h":"61","a":47,"g":"महिला","e":"WFH2804730","t":"मूल"},{"s":412,"n":"पूरन सिंह","rt":"पिता","rn":"पन्ना लाल","h":"62","a":71,"g":"पुरुष","e":"DGZ2813392","t":"मूल"},{"s":413,"n":"अबधेश कुमार","rt":"पिता","rn":"पूरन सिंह","h":"62","a":37,"g":"पुरुष","e":"WFH1264118","t":"मूल"},{"s":414,"n":"सुरेश चन्द्र","rt":"पिता","rn":"हीत राम","h":"63","a":42,"g":"पुरुष","e":"DGZ2813319","t":"मूल"},{"s":415,"n":"गुडडी","rt":"पति","rn":"सुरेश चन्द्र","h":"६३","a":40,"g":"महिला","e":"WFH0340042","t":"मूल"},{"s":416,"n":"प्रेमपाल","rt":"पिता","rn":"संकटू","h":"64","a":73,"g":"पुरुष","e":"UP/69/340/0669246","t":"मूल"},{"s":417,"n":"राजश्री","rt":"पति","rn":"प्रेमपाल","h":"64","a":71,"g":"महिला","e":"UP/69/340/0669247","t":"मूल"},{"s":418,"n":"क्रष्ण देवी","rt":"पति","rn":"वावूराम","h":"64","a":69,"g":"महिला","e":"UP/69/340/0669241","t":"मूल"},{"s":419,"n":"कशर देवी","rt":"पति","rn":"पूरन सिंह","h":"64","a":66,"g":"महिला","e":"WFH1264175","t":"मूल"},{"s":420,"n":"रामशंकर","rt":"पिता","rn":"पूरन सिंह","h":"64","a":52,"g":"पुरुष","e":"WFH1264217","t":"मूल"},{"s":421,"n":"रामसेवक","rt":"पिता","rn":"पन्ना लाल","h":"64","a":49,"g":"पुरुष","e":"DGZ2813053","t":"मूल"},{"s":422,"n":"अनिता देवी","rt":"पति","rn":"राम सेवक","h":"64","a":45,"g":"महिला","e":"DGZ2813111","t":"मूल"},{"s":423,"n":"राम नरेश","rt":"पिता","rn":"बाबूराम","h":"64","a":35,"g":"पुरुष","e":"WFH1691971","t":"मूल"},{"s":424,"n":"पूनम देवी","rt":"पति","rn":"रामशंकर","h":"64","a":35,"g":"महिला","e":"WFH2002962","t":"मूल"},{"s":425,"n":"हेमलता","rt":"पति","rn":"रामनरेश","h":"64","a":33,"g":"महिला","e":"WFH2473874","t":"मूल"},{"s":426,"n":"बबली","rt":"पति","rn":"महेन्द्रपाल सिंह","h":"६४","a":31,"g":"महिला","e":"WFH3847001","t":"मूल"},{"s":427,"n":"ललिता","rt":"पिता","rn":"रामसेवक","h":"64","a":22,"g":"महिला","e":"WFH3580339","t":"मूल"},{"s":428,"n":"मौरश्री","rt":"पति","rn":"वेदराम","h":"65","a":71,"g":"महिला","e":"UP/69/340/0669217","t":"मूल"},{"s":429,"n":"बलवीर सिंह","rt":"पिता","rn":"वेदराम","h":"65","a":41,"g":"पुरुष","e":"DGZ2813160","t":"मूल"},{"s":430,"n":"सीमा देवी","rt":"पति","rn":"बलवीर सिंह","h":"65","a":33,"g":"महिला","e":"WFH2002699","t":"मूल"},{"s":431,"n":"जितेन्द्र सिंह","rt":"पिता","rn":"वेदराम","h":"65","a":32,"g":"पुरुष","e":"WFH2804284","t":"मूल"},{"s":432,"n":"राधा देवी","rt":"पति","rn":"जितेन्द्र सिंह","h":"65","a":30,"g":"महिला","e":"WFH2804268","t":"मूल"},{"s":433,"n":"वीरेन्द्र प्रताप सिंह","rt":"पिता","rn":"जिलेदार सिंह","h":"65 ख","a":41,"g":"पुरुष","e":"WFH0611574","t":"मूल"},{"s":434,"n":"श्याम सिंह","rt":"पिता","rn":"भीकम सिंह","h":"66","a":65,"g":"पुरुष","e":"UP/69/340/0669242","t":"मूल"},{"s":435,"n":"अशोक कुमारी","rt":"पति","rn":"श्याम सिंह","h":"66","a":63,"g":"महिला","e":"UP/69/340/0669243","t":"मूल"},{"s":436,"n":"संजय कुमार","rt":"पिता","rn":"भीकम सिंह","h":"६६","a":44,"g":"पुरुष","e":"WFH0571414","t":"मूल"},{"s":437,"n":"सचिन राजपूत","rt":"पिता","rn":"श्याम सिंह","h":"66","a":25,"g":"पुरुष","e":"WFH2971505","t":"मूल"},{"s":438,"n":"वेदराम","rt":"पिता","rn":"करन सिंह","h":"67","a":78,"g":"पुरुष","e":"WFH0611921","t":"मूल"},{"s":439,"n":"दुमैती","rt":"पति","rn":"वेदराम","h":"67","a":73,"g":"महिला","e":"WFH1264134","t":"मूल"},{"s":440,"n":"देवेन्द्र सिंह","rt":"पिता","rn":"रामचरन","h":"67","a":56,"g":"पुरुष","e":"DGZ2812931","t":"मूल"},{"s":441,"n":"कु. धन देवी","rt":"पिता","rn":"वेदराम सिंह","h":"67","a":30,"g":"महिला","e":"WFH2500429","t":"मूल"},{"s":442,"n":"सोमन्ती","rt":"पति","rn":"सूरजपाल","h":"70","a":77,"g":"महिला","e":"WFH0611384","t":"मूल"},{"s":443,"n":"श्यामा देवी","rt":"पति","rn":"देवेन्द्र सिंह","h":"70","a":54,"g":"महिला","e":"DGZ2813004","t":"मूल"},{"s":444,"n":"ऊषा देवी","rt":"पति","rn":"दवराज","h":"70","a":42,"g":"महिला","e":"WFH2473924","t":"मूल"},{"s":445,"n":"वीरेन्द्र सिंह","rt":"पिता","rn":"सूरजपाल सिंह","h":"७०","a":35,"g":"पुरुष","e":"WFH2168797","t":"मूल"},{"s":446,"n":"ज्ञान देवी","rt":"पति","rn":"वीरेन्द्र","h":"70","a":33,"g":"महिला","e":"WFH2334480","t":"मूल"},{"s":447,"n":"राम बहादुर","rt":"पिता","rn":"थान सिंह","h":"71","a":70,"g":"पुरुष","e":"WFH1264092","t":"मूल"},{"s":448,"n":"मछला देवी","rt":"पति","rn":"रामवहादुर","h":"71","a":67,"g":"महिला","e":"UP/69/340/0669214","t":"मूल"},{"s":449,"n":"राजू","rt":"पिता","rn":"थान सिंह","h":"71","a":57,"g":"पुरुष","e":"WFH0611483","t":"मूल"},{"s":450,"n":"रेशमा","rt":"पति","rn":"राजू","h":"71","a":55,"g":"महिला","e":"DGZ1634377","t":"मूल"},{"s":451,"n":"सिकन्दर सिंह","rt":"पिता","rn":"राजू","h":"७१","a":35,"g":"पुरुष","e":"WFH2473932","t":"मूल"},{"s":452,"n":"जय प्रकाश","rt":"पिता","rn":"रोहन सिंह","h":"71","a":23,"g":"पुरुष","e":"WFH3711264","t":"मूल"},{"s":453,"n":"नेम सिंह","rt":"पिता","rn":"रामबहादुर सिंह","h":"71","a":20,"g":"पुरुष","e":"WFH3610292","t":"मूल"},{"s":454,"n":"रामपाल","rt":"पिता","rn":"संकटू","h":"72","a":63,"g":"पुरुष","e":"UP/69/340/0669244","t":"मूल"},{"s":455,"n":"शिशुपाल","rt":"पिता","rn":"कुमरसेन","h":"72","a":52,"g":"पुरुष","e":"WFH0611392","t":"मूल"},{"s":456,"n":"व्रजश कुमार","rt":"पिता","rn":"मोती लाल","h":"72","a":41,"g":"पुरुष","e":"DGZ2812899","t":"मूल"},{"s":457,"n":"वीर बहादुर","rt":"पिता","rn":"रामपाल","h":"72","a":31,"g":"पुरुष","e":"WFH2500403","t":"मूल"},{"s":458,"n":"चोव सिंह","rt":"पिता","rn":"सकटू","h":"73","a":58,"g":"पुरुष","e":"WFH0611590","t":"मूल"},{"s":459,"n":"कायम सिंह","rt":"पिता","rn":"सकटू","h":"73","a":54,"g":"पुरुष","e":"WFH2003184","t":"मूल"},{"s":460,"n":"बबलू","rt":"पिता","rn":"चोब सिंह","h":"73","a":32,"g":"पुरुष","e":"WFH2804755","t":"मूल"},{"s":461,"n":"कचनदेवी","rt":"पति","rn":"बवलू","h":"73","a":32,"g":"महिला","e":"DGZ2813327","t":"मूल"},{"s":462,"n":"दुर्वीन सिंह","rt":"पिता","rn":"तालेवर","h":"74","a":48,"g":"पुरुष","e":"DGZ2813210","t":"मूल"},{"s":463,"n":"कुसमा देवी","rt":"पति","rn":"दुर्बीन सिंह","h":"74","a":46,"g":"महिला","e":"DGZ2813244","t":"मूल"},{"s":464,"n":"मान सिंह","rt":"पिता","rn":"तालेवर","h":"74","a":45,"g":"पुरुष","e":"DGZ2813293","t":"मूल"},{"s":465,"n":"वेद वती","rt":"पति","rn":"मान सिंह","h":"74","a":43,"g":"महिला","e":"WFH0611608","t":"मूल"},{"s":466,"n":"शेर सिंह","rt":"पिता","rn":"तालेवर","h":"74","a":37,"g":"पुरुष","e":"WFH2003036","t":"मूल"},{"s":467,"n":"शशी देवी","rt":"पति","rn":"शेर सिंह","h":"74","a":34,"g":"महिला","e":"UP/69/340/0669248","t":"मूल"},{"s":468,"n":"अजय कुमार","rt":"पिता","rn":"दूरवीन सिंह","h":"74","a":25,"g":"पुरुष","e":"WFH3848918","t":"मूल"},{"s":469,"n":"आशीष कुमार","rt":"पिता","rn":"दुरवीन सिंह","h":"74","a":23,"g":"पुरुष","e":"WFH3848959","t":"मूल"},{"s":470,"n":"गुड्डी","rt":"पति","rn":"कुमरपाल","h":"75","a":64,"g":"महिला","e":"UP/69/340/0669230","t":"मूल"},{"s":471,"n":"मुन्ना लाल","rt":"पिता","rn":"ग्याप्रसाद","h":"76","a":68,"g":"पुरुष","e":"UP/69/340/0669210","t":"मूल"},{"s":472,"n":"मुकेश कुमार","rt":"पिता","rn":"राजकुमार","h":"76","a":42,"g":"पुरुष","e":"DGZ2813012","t":"मूल"},{"s":473,"n":"बृजमोहन","rt":"पिता","rn":"मुन्नालाल","h":"76","a":37,"g":"पुरुष","e":"WFH0611582","t":"मूल"},{"s":474,"n":"सोनम देवी","rt":"पति","rn":"बृजमोहन","h":"76","a":33,"g":"महिला","e":"WFH2168805","t":"मूल"},{"s":475,"n":"प्रीती","rt":"पति","rn":"मुकेश कुमार","h":"76","a":32,"g":"महिला","e":"WFH2334357","t":"मूल"},{"s":476,"n":"हरवीर सिंह","rt":"पिता","rn":"मुन्नालाल","h":"76","a":25,"g":"पुरुष","e":"WFH3712700","t":"मूल"},{"s":477,"n":"राम देवी","rt":"पति","rn":"गोरे लाल","h":"77","a":71,"g":"महिला","e":"DGZ1634419","t":"मूल"},{"s":478,"n":"जयवीर","rt":"पिता","rn":"ग्याप्रासाद","h":"77","a":49,"g":"पुरुष","e":"UP/69/340/0669257","t":"मूल"},{"s":479,"n":"नीलम","rt":"पति","rn":"जीवेनद्र सिंह","h":"77","a":42,"g":"महिला","e":"WFH2804771","t":"मूल"},{"s":480,"n":"जीवेन्द्र सिंह","rt":"पिता","rn":"गौरे लाल","h":"77","a":30,"g":"पुरुष","e":"WFH2334514","t":"मूल"},{"s":481,"n":"कुमारी शिवानी","rt":"पिता","rn":"जयवीर सिंह","h":"77","a":27,"g":"महिला","e":"WFH2805109","t":"मूल"},{"s":482,"n":"संजय कुमार","rt":"पिता","rn":"जयवीर सिंह","h":"77","a":21,"g":"पुरुष","e":"WFH3609575","t":"मूल"},{"s":483,"n":"नन्नू","rt":"पिता","rn":"तालेवर","h":"78","a":69,"g":"पुरुष","e":"UP/69/340/0669207","t":"मूल"},{"s":484,"n":"इन्द्रपाल","rt":"पिता","rn":"तालेवर","h":"78","a":63,"g":"पुरुष","e":"UP/69/340/0669208","t":"मूल"},{"s":485,"n":"मुन्नी देवी","rt":"पति","rn":"इन्द्रपाल","h":"78","a":61,"g":"महिला","e":"UP/69/340/0669209","t":"मूल"},{"s":486,"n":"दूर्वीन सिंह","rt":"पिता","rn":"अनोखे लाल","h":"78","a":45,"g":"पुरुष","e":"DGZ2813277","t":"मूल"},{"s":487,"n":"सुष्मा देवी","rt":"पति","rn":"दूर्वीन सिंह","h":"78","a":42,"g":"महिला","e":"DGZ2813301","t":"मूल"},{"s":488,"n":"सत्यवीर सिंह","rt":"पिता","rn":"इन्द्रपाल","h":"78","a":37,"g":"पुरुष","e":"WFH1333186","t":"मूल"},{"s":489,"n":"वीरपाल सिंह","rt":"पिता","rn":"इन्द्रपाल","h":"78","a":33,"g":"पुरुष","e":"WFH2002798","t":"मूल"},{"s":490,"n":"सुमन देवी","rt":"पति","rn":"सत्यवीर","h":"78","a":33,"g":"महिला","e":"WFH2168813","t":"मूल"},{"s":491,"n":"गोविन्द कुमार","rt":"पिता","rn":"अनोखेलाल","h":"78","a":28,"g":"पुरुष","e":"WFH2903573","t":"मूल"},{"s":492,"n":"अज्जू देवी","rt":"पति","rn":"गोविन्द कुमार","h":"78","a":27,"g":"महिला","e":"WFH2903581","t":"मूल"},{"s":493,"n":"शिखा","rt":"पति","rn":"वीरपाल सिंग सिंग","h":"78","a":22,"g":"महिला","e":"WFH3574431","t":"मूल"},{"s":494,"n":"कमलेश","rt":"पिता","rn":"रघुवीर सिंह","h":"79","a":53,"g":"पुरुष","e":"UP/69/340/0669203","t":"मूल"},{"s":495,"n":"पूनम देवी","rt":"पति","rn":"कमलेश","h":"79","a":49,"g":"महिला","e":"WFH3634995","t":"मूल"},{"s":496,"n":"रजनी","rt":"पिता","rn":"कमलेश","h":"79","a":20,"g":"महिला","e":"WFH3610250","t":"मूल"},{"s":497,"n":"सुदामा","rt":"पति","rn":"नेत्रपाल","h":"80","a":73,"g":"महिला","e":"UP/69/340/0669238","t":"मूल"},{"s":498,"n":"कितावश्री","rt":"पति","rn":"भीकम सिंह","h":"80","a":72,"g":"महिला","e":"UP/69/340/0669201","t":"मूल"},{"s":499,"n":"नाहर सिंह","rt":"पिता","rn":"कुमरपाल","h":"80","a":66,"g":"पुरुष","e":"UP/69/340/0669181","t":"मूल"},{"s":500,"n":"रामकली","rt":"पति","rn":"नाहर सिंह","h":"80","a":64,"g":"महिला","e":"UP/69/340/0669182","t":"मूल"},{"s":501,"n":"रामवरन","rt":"पिता","rn":"श्याम सिंह","h":"80","a":44,"g":"पुरुष","e":"DGZ2812964","t":"मूल"},{"s":502,"n":"धर्मेन्द्र","rt":"पिता","rn":"रामस्वरूप","h":"80","a":43,"g":"पुरुष","e":"WFH0340018","t":"मूल"},{"s":503,"n":"अवनीश कुमार","rt":"पिता","rn":"नाहर सिंह","h":"80","a":37,"g":"पुरुष","e":"WFH1477074","t":"मूल"},{"s":504,"n":"उमा देवी","rt":"पति","rn":"धर्मेन्द्र सिंह","h":"80","a":36,"g":"महिला","e":"WFH2804300","t":"मूल"},{"s":505,"n":"बबलू","rt":"पिता","rn":"रामस्वरूप","h":"80","a":32,"g":"पुरुष","e":"WFH2002939","t":"मूल"},{"s":506,"n":"भूपेन्द्र सिंह","rt":"पिता","rn":"नाहर सिंह","h":"80","a":29,"g":"पुरुष","e":"WFH2568285","t":"मूल"},{"s":507,"n":"रवींद्र सिंग","rt":"पिता","rn":"भीकम सिंग","h":"80","a":26,"g":"पुरुष","e":"WFH2915791","t":"मूल"},{"s":508,"n":"अंजली देवी","rt":"पति","rn":"अवनीश कुमार","h":"80","a":25,"g":"महिला","e":"WFH2971513","t":"मूल"},{"s":509,"n":"अजीत","rt":"पिता","rn":"बाबू राम","h":"81","a":44,"g":"पुरुष","e":"DGZ2813046","t":"मूल"},{"s":510,"n":"प्रेमलता देवी","rt":"पति","rn":"अंजीत सिंह","h":"81","a":39,"g":"महिला","e":"WFH2002764","t":"मूल"},{"s":511,"n":"किशोर कुमार","rt":"पिता","rn":"वावू राम","h":"81","a":35,"g":"पुरुष","e":"WFH1421569","t":"मूल"},{"s":512,"n":"वीना देवी","rt":"पति","rn":"किशोर कुमार","h":"81","a":25,"g":"महिला","e":"WFH2971539","t":"मूल"},{"s":513,"n":"मार्गश्री","rt":"पति","rn":"श्रीराम","h":"82","a":77,"g":"महिला","e":"UP/69/340/0669252","t":"मूल"},{"s":514,"n":"राजपाल","rt":"पिता","rn":"सरदार सिंह","h":"82","a":63,"g":"पुरुष","e":"WFH0339796","t":"मूल"},{"s":515,"n":"ओमवती","rt":"पति","rn":"राजाल","h":"82","a":61,"g":"महिला","e":"WFH1264076","t":"मूल"},{"s":516,"n":"अनिमेश कुमार","rt":"पिता","rn":"श्रीराम","h":"82","a":51,"g":"पुरुष","e":"UP/69/340/0669255","t":"मूल"},{"s":517,"n":"दुर्बीन कुमारी","rt":"पति","rn":"कृष्णपाल","h":"82","a":49,"g":"महिला","e":"WFH1333178","t":"मूल"},{"s":518,"n":"सत्यवती","rt":"पति","rn":"अनिमेश कुमार","h":"82","a":48,"g":"महिला","e":"UP/69/340/0669254","t":"मूल"},{"s":519,"n":"उमेश कुमार","rt":"पिता","rn":"श्रीराम","h":"82","a":47,"g":"पुरुष","e":"UP/69/340/0669253","t":"मूल"},{"s":520,"n":"आरती","rt":"पिता","rn":"शशीकपूर","h":"82","a":34,"g":"महिला","e":"WFH2804805","t":"मूल"},{"s":521,"n":"रिषी कपूर","rt":"पिता","rn":"राजपाल","h":"82","a":33,"g":"पुरुष","e":"WFH2002848","t":"मूल"},{"s":522,"n":"मुन्नेशकुमार","rt":"पिता","rn":"अनमेश कुमार","h":"८२","a":30,"g":"पुरुष","e":"WFH2903631","t":"मूल"},{"s":523,"n":"हंस कुमारी","rt":"पति","rn":"ऋषी कपूर","h":"82","a":27,"g":"महिला","e":"DGZ2813145","t":"मूल"},{"s":524,"n":"कस्तुरी","rt":"पति","rn":"हरीपाल","h":"84","a":72,"g":"महिला","e":"UP/69/340/0669260","t":"मूल"},{"s":525,"n":"राम रतन","rt":"पिता","rn":"हरीपाल","h":"84","a":59,"g":"पुरुष","e":"UP/69/340/0669261","t":"मूल"},{"s":526,"n":"सुधा","rt":"पति","rn":"चिन्तामणी","h":"84","a":57,"g":"महिला","e":"UP/69/340/0669262","t":"मूल"},{"s":527,"n":"मान सिंह","rt":"पिता","rn":"हरिपाल","h":"84","a":46,"g":"पुरुष","e":"WFH2473957","t":"मूल"},{"s":528,"n":"विक्रम सिंह","rt":"पिता","rn":"रामपाल सिंह","h":"84","a":44,"g":"पुरुष","e":"WFH2002731","t":"मूल"},{"s":529,"n":"ललितेश","rt":"पति","rn":"विक्रम सिंह","h":"84","a":38,"g":"महिला","e":"WFH2168821","t":"मूल"},{"s":530,"n":"हेमलता","rt":"पति","rn":"उमेश चन्द्र","h":"84","a":33,"g":"महिला","e":"WFH3372729","t":"मूल"},{"s":531,"n":"मुन्नेश","rt":"पिता","rn":"हरलाल","h":"84","a":33,"g":"पुरुष","e":"WFH3710092","t":"मूल"},{"s":532,"n":"धर्मेंद्र कुमार","rt":"पिता","rn":"उमेश कुमार","h":"84","a":23,"g":"पुरुष","e":"WFH2334431","t":"मूल"},{"s":533,"n":"पंकज कुमार","rt":"पिता","rn":"मान सिंह","h":"84","a":20,"g":"पुरुष","e":"WFH0571331","t":"मूल"},{"s":534,"n":"प्रेमवती","rt":"पति","rn":"रामस्वरुप","h":"85","a":63,"g":"महिला","e":"UP/69/340/0669239","t":"मूल"},{"s":535,"n":"श्याम सिंह","rt":"पिता","rn":"भूप सिंह","h":"85","a":55,"g":"पुरुष","e":"WFH0260323","t":"मूल"},{"s":536,"n":"रामकुमार","rt":"पिता","rn":"प्रेमपाल सिंह","h":"85","a":46,"g":"पुरुष","e":"WFH1264183","t":"मूल"},{"s":537,"n":"बेबी","rt":"पति","rn":"रामकुमार","h":"85","a":43,"g":"महिला","e":"WFH1692201","t":"मूल"},{"s":538,"n":"गोमती","rt":"पति","rn":"सुघर सिंह","h":"86","a":65,"g":"महिला","e":"UP/69/340/0669263","t":"मूल"},{"s":539,"n":"गीतादेवी","rt":"पिता","rn":"जीवाराम","h":"86","a":46,"g":"महिला","e":"WFH2804862","t":"मूल"},{"s":540,"n":"जीवा राम","rt":"पिता","rn":"सुधर सिंह","h":"८६","a":44,"g":"पुरुष","e":"WFH1333152","t":"मूल"},{"s":541,"n":"भारतसिंह","rt":"पिता","rn":"सुघरसिंह","h":"86","a":32,"g":"पुरुष","e":"WFH2804839","t":"मूल"},{"s":542,"n":"हरिश्चन्द्र","rt":"पिता","rn":"चोखे लाल","h":"87","a":78,"g":"पुरुष","e":"DGZ1143023","t":"मूल"},{"s":543,"n":"राकेश","rt":"पिता","rn":"हरिश्चन्द्र","h":"87","a":53,"g":"पुरुष","e":"WFH0571299","t":"मूल"},{"s":544,"n":"हुकुम सिंह","rt":"पिता","rn":"हरिश्चन्द्र","h":"87","a":49,"g":"पुरुष","e":"DGZ2812949","t":"मूल"},{"s":545,"n":"ओम वती","rt":"पति","rn":"उमेश कुमार","h":"87","a":43,"g":"महिला","e":"DGZ2813103","t":"मूल"},{"s":546,"n":"उदयपाल","rt":"पिता","rn":"हरश्चिन्द्र","h":"87","a":39,"g":"पुरुष","e":"WFH2002988","t":"मूल"},{"s":547,"n":"रामलक्ष्मी","rt":"पति","rn":"उदयपाल","h":"87","a":36,"g":"महिला","e":"DGZ2813228","t":"मूल"},{"s":548,"n":"तारा देवी","rt":"पति","rn":"जयवीर सिंह","h":"87 क","a":47,"g":"महिला","e":"WFH2002996","t":"मूल"},{"s":549,"n":"नवाव सिंह","rt":"पिता","rn":"नेत्रपाल","h":"89","a":66,"g":"पुरुष","e":"DGZ2813376","t":"मूल"},{"s":550,"n":"सत्यवती","rt":"पति","rn":"नवाव सिंह","h":"89","a":64,"g":"महिला","e":"DGZ2813350","t":"मूल"},{"s":551,"n":"महादेवी","rt":"पति","rn":"विजयपाल सिंह","h":"89","a":58,"g":"महिला","e":"WFH1692151","t":"मूल"},{"s":552,"n":"अमर सिंह","rt":"पिता","rn":"नेत्रपाल","h":"89","a":58,"g":"पुरुष","e":"UP/69/340/0669191","t":"मूल"},{"s":553,"n":"मार्गश्री","rt":"पति","rn":"अमर सिंह","h":"89","a":56,"g":"महिला","e":"DGZ1241207","t":"मूल"},{"s":554,"n":"ब्रजश कुमारी","rt":"पति","rn":"रामरतन","h":"89","a":55,"g":"महिला","e":"WFH1333160","t":"मूल"},{"s":555,"n":"उर्मिला देवी","rt":"पति","rn":"मान सिंह","h":"89","a":43,"g":"महिला","e":"DGZ2813152","t":"मूल"},{"s":556,"n":"ज्ञान सिंह","rt":"पिता","rn":"विजयपाल सिंह","h":"89","a":39,"g":"पुरुष","e":"WFH1692169","t":"मूल"},{"s":557,"n":"नीलम देवी","rt":"पति","rn":"ज्ञान सिंह","h":"89","a":37,"g":"महिला","e":"WFH1692177","t":"मूल"},{"s":558,"n":"श्याम सिंह","rt":"पिता","rn":"विजयपाल सिंह","h":"89","a":37,"g":"पुरुष","e":"WFH1692185","t":"मूल"},{"s":559,"n":"अवनीश कुमार","rt":"पिता","rn":"नेत्रपाल","h":"89","a":37,"g":"पुरुष","e":"WFH2971547","t":"मूल"},{"s":560,"n":"राजेश कुमार","rt":"पिता","rn":"विजय पाल सिंह","h":"89","a":35,"g":"पुरुष","e":"WFH1692193","t":"मूल"},{"s":561,"n":"लक्ष्मण सिंह","rt":"पिता","rn":"नेत्रपाल","h":"89","a":35,"g":"पुरुष","e":"WFH2003226","t":"मूल"},{"s":562,"n":"यशपाल","rt":"पिता","rn":"नेत्रपाल सिंह","h":"89","a":34,"g":"पुरुष","e":"WFH2002830","t":"मूल"},{"s":563,"n":"अशोक कुमार","rt":"पिता","rn":"विजय पाल सिंह","h":"89","a":32,"g":"पुरुष","e":"WFH2804896","t":"मूल"},{"s":564,"n":"प्रीती","rt":"पति","rn":"श्याम सिंह","h":"89","a":29,"g":"महिला","e":"WFH2804334","t":"मूल"},{"s":565,"n":"रसना","rt":"पति","rn":"आदेश कुमार","h":"89","a":29,"g":"महिला","e":"WFH2804359","t":"मूल"},{"s":566,"n":"ओमवीर सिंह","rt":"पिता","rn":"अमर सिंह","h":"89","a":29,"g":"पुरुष","e":"WFH2804417","t":"मूल"},{"s":567,"n":"पूजा","rt":"पति","rn":"राजेश कुमार","h":"89","a":27,"g":"महिला","e":"WFH3846284","t":"मूल"},{"s":568,"n":"धर्मवीर","rt":"पिता","rn":"अमर सिंह","h":"89","a":25,"g":"पुरुष","e":"WFH2971521","t":"मूल"},{"s":569,"n":"देवेंद्र कुमार","rt":"पिता","rn":"विजयपाल","h":"89","a":25,"g":"पुरुष","e":"WFH2971554","t":"मूल"},{"s":570,"n":"रुबी देवी","rt":"पति","rn":"यशपाल सिंह","h":"89","a":25,"g":"महिला","e":"WFH2971570","t":"मूल"},{"s":571,"n":"सतेंद्र कुमार","rt":"पिता","rn":"विजयपाल सिंह","h":"89","a":21,"g":"पुरुष","e":"WFH3716727","t":"मूल"},{"s":572,"n":"रेखा","rt":"पति","rn":"यादराम","h":"90","a":59,"g":"महिला","e":"DGZ1142975","t":"मूल"},{"s":573,"n":"योगेन्द्र सिंह","rt":"पिता","rn":"नाथू राम","h":"90","a":43,"g":"पुरुष","e":"WFH0340075","t":"मूल"},{"s":574,"n":"विशुनदयाल","rt":"पिता","rn":"हुव्व लाल","h":"91","a":66,"g":"पुरुष","e":"DGZ1142959","t":"मूल"},{"s":575,"n":"वैश्यमती","rt":"पति","rn":"विशुनदयाल","h":"91","a":64,"g":"महिला","e":"DGZ1142967","t":"मूल"},{"s":576,"n":"अनेक सिंह","rt":"पिता","rn":"विशुन दयाल","h":"91","a":36,"g":"पुरुष","e":"WFH1692078","t":"मूल"},{"s":577,"n":"लक्ष्मी देवी","rt":"पति","rn":"अनेक सिंह","h":"91","a":35,"g":"महिला","e":"WFH1692086","t":"मूल"},{"s":578,"n":"पुष्पेन्द्र सिंह","rt":"पिता","rn":"विशुन दयाल","h":"91","a":34,"g":"पुरुष","e":"WFH1692060","t":"मूल"},{"s":579,"n":"नीलेश देवी","rt":"पति","rn":"पुष्पेन्द्र","h":"91","a":33,"g":"महिला","e":"WFH2168839","t":"मूल"},{"s":580,"n":"यादराम","rt":"पिता","rn":"हुव्व लाल","h":"92","a":63,"g":"पुरुष","e":"WFH0339812","t":"मूल"},{"s":581,"n":"कप्तान सिंह","rt":"पिता","rn":"कुमरपाल","h":"93","a":61,"g":"पुरुष","e":"UP/69/340/0669183","t":"मूल"},{"s":582,"n":"किताव श्री","rt":"पति","rn":"कप्तान सिंह","h":"93","a":58,"g":"महिला","e":"UP/69/340/0669184","t":"मूल"},{"s":583,"n":"विजयपाल","rt":"पिता","rn":"कुमरपाल","h":"93","a":51,"g":"पुरुष","e":"UP/69/340/0669185","t":"मूल"},{"s":584,"n":"मंगेश कुमार","rt":"पिता","rn":"कप्तान सिंह","h":"93","a":38,"g":"पुरुष","e":"WFH1477082","t":"मूल"},{"s":585,"n":"हेमन्त कुमार","rt":"पिता","rn":"कप्तानसिंह","h":"93","a":30,"g":"पुरुष","e":"WFH2804953","t":"मूल"},{"s":586,"n":"अंबिका राजपूत राजपूत","rt":"पति","rn":"मंगेश कुमार कुमार","h":"93","a":28,"g":"महिला","e":"WFH3574381","t":"मूल"},{"s":587,"n":"सुपेन्द्र सिंह","rt":"पिता","rn":"विजयपाल सिंह","h":"93","a":27,"g":"पुरुष","e":"WFH2805174","t":"मूल"},{"s":588,"n":"रोशनी","rt":"पिता","rn":"विजयपाल सिंह","h":"93","a":19,"g":"महिला","e":"WFH3830478","t":"मूल"},{"s":589,"n":"धनपाल","rt":"पिता","rn":"नाथुराम","h":"94","a":66,"g":"पुरुष","e":"WFH0571349","t":"मूल"},{"s":590,"n":"राजू","rt":"पिता","rn":"नाथुराम","h":"94","a":58,"g":"पुरुष","e":"DGZ2813020","t":"मूल"},{"s":591,"n":"ममता","rt":"पति","rn":"राजू","h":"94","a":53,"g":"महिला","e":"DGZ2813087","t":"मूल"},{"s":592,"n":"कतुकी","rt":"पति","rn":"रामप्रसाद","h":"95","a":80,"g":"महिला","e":"UP/69/340/0669175","t":"मूल"},{"s":593,"n":"अशोक कुमार","rt":"पिता","rn":"रामप्रसाद","h":"95","a":51,"g":"पुरुष","e":"UP/69/340/0669176","t":"मूल"},{"s":594,"n":"रवि कुमार","rt":"पिता","rn":"राजन सिंह","h":"95 क","a":43,"g":"पुरुष","e":"WFH1477090","t":"मूल"},{"s":595,"n":"मोहन देवी","rt":"पति","rn":"चरन सिंह","h":"96","a":69,"g":"महिला","e":"DGZ2812972","t":"मूल"},{"s":596,"n":"कमलेश","rt":"पिता","rn":"कोमल सिंह","h":"96","a":53,"g":"पुरुष","e":"UP/69/340/0669180","t":"मूल"},{"s":597,"n":"हरिओम","rt":"पिता","rn":"चरन सिंह","h":"96","a":38,"g":"पुरुष","e":"WFH1361195","t":"मूल"},{"s":598,"n":"अखिलेश कुमार","rt":"पिता","rn":"कोमल सिंह","h":"96","a":37,"g":"पुरुष","e":"WFH0611525","t":"मूल"},{"s":599,"n":"नीरज देवी","rt":"पति","rn":"अखिलेश कुमार","h":"96","a":34,"g":"महिला","e":"WFH3566387","t":"मूल"},{"s":600,"n":"गीता देवी","rt":"पति","rn":"हरिओम","h":"96","a":32,"g":"महिला","e":"WFH2334134","t":"मूल"},{"s":601,"n":"प्रताप सिंह","rt":"पिता","rn":"रामरक्षपाल सिंह","h":"97","a":43,"g":"पुरुष","e":"WFH0571406","t":"मूल"},{"s":602,"n":"नेकराम","rt":"पिता","rn":"भोजराज","h":"99","a":84,"g":"पुरुष","e":"UP/69/340/0669268","t":"मूल"},{"s":603,"n":"श्यामा","rt":"पति","rn":"जयपाल","h":"99","a":84,"g":"महिला","e":"UP/69/340/0669265","t":"मूल"},{"s":604,"n":"रामवीर सिंह","rt":"पिता","rn":"रामकिशन","h":"99","a":61,"g":"पुरुष","e":"UP/69/340/0669271","t":"मूल"},{"s":605,"n":"रामबाबू","rt":"पिता","rn":"जयपाल","h":"99","a":60,"g":"पुरुष","e":"UP/69/340/0669266","t":"मूल"},{"s":606,"n":"कृष्णवती","rt":"पति","rn":"रामवीर सिंह","h":"99","a":58,"g":"महिला","e":"WFH0611533","t":"मूल"},{"s":607,"n":"सुहागवती","rt":"पति","rn":"रामबाबू","h":"99","a":58,"g":"महिला","e":"WFH0340067","t":"मूल"},{"s":608,"n":"रमेश","rt":"पिता","rn":"जयपाल","h":"99","a":55,"g":"पुरुष","e":"UP/69/340/0669267","t":"मूल"},{"s":609,"n":"सुमन","rt":"पति","rn":"रमेश","h":"99","a":53,"g":"महिला","e":"DGZ2813285","t":"मूल"},{"s":610,"n":"मन्जू","rt":"पति","rn":"राकेश","h":"99","a":50,"g":"महिला","e":"WFH2334662","t":"मूल"},{"s":611,"n":"प्रवीन कुमार","rt":"पिता","rn":"नेकराम","h":"99","a":37,"g":"पुरुष","e":"WFH0260430","t":"मूल"},{"s":612,"n":"मनोज कुमार","rt":"पिता","rn":"राकेश","h":"99","a":37,"g":"पुरुष","e":"WFH1692037","t":"मूल"},{"s":613,"n":"राम प्रताप","rt":"पिता","rn":"राम वीर सिंह","h":"99","a":34,"g":"पुरुष","e":"WFH1593102","t":"मूल"},{"s":614,"n":"प्रीती देवी","rt":"पति","rn":"प्रवीन कुमार","h":"99","a":33,"g":"महिला","e":"WFH2168847","t":"मूल"},{"s":615,"n":"सुखदेव","rt":"पिता","rn":"रामबाबू","h":"99","a":33,"g":"पुरुष","e":"WFH2002772","t":"मूल"},{"s":616,"n":"नीरू","rt":"पति","rn":"रामप्रताप","h":"99","a":33,"g":"महिला","e":"WFH2804441","t":"मूल"},{"s":617,"n":"सतेन्द्र सिंह","rt":"पिता","rn":"रामवीर","h":"99","a":32,"g":"पुरुष","e":"WFH2002780","t":"मूल"},{"s":618,"n":"रीता","rt":"पति","rn":"सुखदेव","h":"99","a":29,"g":"महिला","e":"WFH2604932","t":"मूल"},{"s":619,"n":"प्रीती","rt":"पति","rn":"मनोज कुमार","h":"99","a":29,"g":"महिला","e":"WFH2604973","t":"मूल"},{"s":620,"n":"सनोज कुमार","rt":"पिता","rn":"राकेश कुमार","h":"99","a":29,"g":"पुरुष","e":"WFH2604981","t":"मूल"},{"s":621,"n":"मोहन सिंह","rt":"पिता","rn":"रामबाबू","h":"99","a":26,"g":"पुरुष","e":"WFH3372745","t":"मूल"},{"s":622,"n":"प्रदीप बाबू","rt":"पिता","rn":"रामबाबू","h":"99","a":25,"g":"पुरुष","e":"WFH2971596","t":"मूल"},{"s":623,"n":"सौरभ कुमार","rt":"पिता","rn":"रामवीर सिंह","h":"99","a":22,"g":"पुरुष","e":"WFH3610334","t":"मूल"},{"s":624,"n":"सुन्दरी","rt":"पिता","rn":"रामबाबू","h":"99","a":19,"g":"महिला","e":"WFH3818812","t":"मूल"},{"s":625,"n":"शुष्पा","rt":"पति","rn":"राजन सिंह","h":"100","a":63,"g":"महिला","e":"WFH0611491","t":"मूल"},{"s":626,"n":"प्रमोद कुमार","rt":"पिता","rn":"चन्द्र पाल","h":"100","a":53,"g":"पुरुष","e":"WFH0339721","t":"मूल"},{"s":627,"n":"चरन देवी","rt":"पति","rn":"प्रमोद कुमार","h":"100","a":34,"g":"महिला","e":"WFH2334910","t":"मूल"},{"s":628,"n":"रेशम देवी","rt":"पति","rn":"रामरक्षपाल सिंह","h":"101","a":68,"g":"महिला","e":"UP/69/340/0669276","t":"मूल"},{"s":629,"n":"विनेश देवी","rt":"पति","rn":"सतीश","h":"101","a":53,"g":"महिला","e":"WFH0611467","t":"मूल"},{"s":630,"n":"ग्रीश चन्द्र","rt":"पिता","rn":"परसादी","h":"101","a":48,"g":"पुरुष","e":"WFH0340034","t":"मूल"},{"s":631,"n":"अनिता","rt":"पति","rn":"ग्रीश चन्द्र","h":"101","a":45,"g":"महिला","e":"DGZ1633981","t":"मूल"},{"s":632,"n":"राधा","rt":"पति","rn":"अनिल कुमार","h":"101","a":35,"g":"महिला","e":"WFH1691997","t":"मूल"},{"s":633,"n":"संदीप कुमार","rt":"पिता","rn":"राम रक्षपाल सिंह","h":"101","a":33,"g":"पुरुष","e":"WFH1692011","t":"मूल"},{"s":634,"n":"संजीवकुमारी","rt":"पति","rn":"विजय सिंह","h":"102","a":57,"g":"महिला","e":"DGZ2813202","t":"मूल"},{"s":635,"n":"अवधेश","rt":"पिता","rn":"विजय सिंह","h":"102","a":34,"g":"पुरुष","e":"WFH2002954","t":"मूल"},{"s":636,"n":"शेषपाल","rt":"पिता","rn":"विजय सिंह","h":"102","a":32,"g":"पुरुष","e":"WFH2003176","t":"मूल"},{"s":637,"n":"कल्लू","rt":"पिता","rn":"विजय सिंह","h":"102","a":32,"g":"पुरुष","e":"WFH2804987","t":"मूल"},{"s":638,"n":"प्रेमलता","rt":"पति","rn":"अवधेश","h":"102","a":32,"g":"महिला","e":"WFH2003051","t":"मूल"},{"s":639,"n":"कुमारी लक्ष्मी","rt":"पिता","rn":"विजय सिंह","h":"102","a":25,"g":"महिला","e":"WFH2972230","t":"मूल"},{"s":640,"n":"शीला","rt":"पति","rn":"राजू","h":"103","a":59,"g":"महिला","e":"UP/69/340/0669278","t":"मूल"},{"s":641,"n":"राजू","rt":"पिता","rn":"श्रीचन्द","h":"103","a":54,"g":"पुरुष","e":"UP/69/340/0669287","t":"मूल"},{"s":642,"n":"राजेन्द्र सिंह","rt":"पति","rn":"होरी लाल","h":"103","a":53,"g":"महिला","e":"WFH1264084","t":"मूल"},{"s":643,"n":"शीलेन्द्र सिंह","rt":"पिता","rn":"श्री चन्द्र","h":"103","a":48,"g":"पुरुष","e":"DGZ1633726","t":"मूल"},{"s":644,"n":"सुनीता","rt":"पति","rn":"शीलेन्द्र","h":"103","a":43,"g":"महिला","e":"WFH2804482","t":"मूल"},{"s":645,"n":"रामवरन","rt":"पिता","rn":"राजू","h":"103","a":38,"g":"पुरुष","e":"WFH2804466","t":"मूल"},{"s":646,"n":"सचेन्द्रवीर","rt":"पिता","rn":"राजू","h":"103","a":33,"g":"पुरुष","e":"WFH2003010","t":"मूल"},{"s":647,"n":"सुमन","rt":"पति","rn":"रामवरन","h":"103","a":33,"g":"महिला","e":"WFH2972248","t":"मूल"},{"s":648,"n":"प्रीती","rt":"पति","rn":"सचेन्द्रवीर","h":"103","a":27,"g":"महिला","e":"WFH2804490","t":"मूल"},{"s":649,"n":"जयवीर","rt":"पिता","rn":"राजू","h":"103","a":25,"g":"पुरुष","e":"WFH3645504","t":"मूल"},{"s":650,"n":"चंचल","rt":"पिता","rn":"जयवीर","h":"103","a":23,"g":"महिला","e":"WFH3610110","t":"मूल"},{"s":651,"n":"गौरव कुमार","rt":"पिता","rn":"राजेन्द्र प्रताप","h":"103","a":22,"g":"पुरुष","e":"WFH0611459","t":"मूल"},{"s":652,"n":"ज्ञान सिंह","rt":"पिता","rn":"मान सिंह","h":"103क","a":81,"g":"पुरुष","e":"UP/69/340/0669279","t":"मूल"},{"s":653,"n":"घन श्याम","rt":"पिता","rn":"ज्ञान सिंह","h":"103 क","a":42,"g":"पुरुष","e":"WFH0611806","t":"मूल"},{"s":654,"n":"गायत्री","rt":"पिता","rn":"परसादी","h":"104","a":85,"g":"पुरुष","e":"WFH1361047","t":"मूल"},{"s":655,"n":"रेखा","rt":"पति","rn":"कालेश्वर","h":"104","a":60,"g":"महिला","e":"UP/69/340/0669282","t":"मूल"},{"s":656,"n":"सिपाहीराम","rt":"पिता","rn":"परसादी","h":"104","a":60,"g":"पुरुष","e":"UP/69/340/0669281","t":"मूल"},{"s":657,"n":"ममता","rt":"पति","rn":"सिपाहीराम","h":"104","a":58,"g":"महिला","e":"UP/69/340/0669283","t":"मूल"},{"s":658,"n":"रवींद्र कुमार","rt":"पिता","rn":"सिपाहीराम","h":"104","a":23,"g":"पुरुष","e":"WFH3848975","t":"मूल"},{"s":659,"n":"कालेश्वर","rt":"पिता","rn":"परसादी","h":"105","a":63,"g":"पुरुष","e":"UP/69/340/0669280","t":"मूल"},{"s":660,"n":"रजनीश कुमार","rt":"पिता","rn":"जैगोमपाल","h":"105","a":43,"g":"पुरुष","e":"WFH1263920","t":"मूल"},{"s":661,"n":"उदयवीर","rt":"पिता","rn":"कालेश्वर","h":"105","a":33,"g":"पुरुष","e":"WFH2003028","t":"मूल"},{"s":662,"n":"रजनी","rt":"पिता","rn":"उदयवीर सिंह","h":"105","a":32,"g":"महिला","e":"WFH2805000","t":"मूल"},{"s":663,"n":"दलवीर सिंह","rt":"पिता","rn":"कालेश्वर सिंह","h":"105","a":32,"g":"पुरुष","e":"WFH2805026","t":"मूल"},{"s":664,"n":"राहुल कुमार","rt":"पिता","rn":"गौरेलाल","h":"105","a":28,"g":"पुरुष","e":"WFH3610052","t":"मूल"},{"s":665,"n":"कल्पना","rt":"पति","rn":"राहुल कुमार","h":"105","a":24,"g":"महिला","e":"WFH3609971","t":"मूल"},{"s":666,"n":"रेशम देवी","rt":"पति","rn":"रामनरेश","h":"106","a":59,"g":"महिला","e":"UP/69/340/0669284","t":"मूल"},{"s":667,"n":"अमूती देवी","rt":"पति","rn":"राजेन्द्र सिंह","h":"106","a":55,"g":"महिला","e":"WFH0611475","t":"मूल"},{"s":668,"n":"सिया देवी","rt":"पिता","rn":"विशुनदयाल","h":"112","a":71,"g":"महिला","e":"WFH2804615","t":"मूल"},{"s":669,"n":"जैगोपाल","rt":"पिता","rn":"मंगल सिंह","h":"112","a":65,"g":"पुरुष","e":"UP/69/340/0669289","t":"मूल"},{"s":670,"n":"चन्द्रवती","rt":"पति","rn":"जैगोपाल","h":"112","a":63,"g":"महिला","e":"UP/69/340/0669290","t":"मूल"},{"s":671,"n":"प्रीती कुमारी","rt":"पिता","rn":"विशुनदयाल सिंह","h":"112","a":30,"g":"महिला","e":"WFH2804573","t":"मूल"},{"s":672,"n":"यशोदा","rt":"पति","rn":"रोहित कुमार","h":"112","a":30,"g":"महिला","e":"WFH3711116","t":"मूल"},{"s":673,"n":"टिन्यू","rt":"पिता","rn":"विशुन दयाल","h":"112","a":28,"g":"पुरुष","e":"WFH2804557","t":"मूल"},{"s":674,"n":"रोहित कुमार","rt":"पिता","rn":"जैगोपाल","h":"112","a":28,"g":"पुरुष","e":"WFH3849007","t":"मूल"},{"s":675,"n":"रिचा चौहान","rt":"पिता","rn":"विमलेश्वर सिंह","h":"337","a":22,"g":"महिला","e":"WFH3452802","t":"मूल"},{"s":676,"n":"दुर्गेश कुमारी","rt":"पति","rn":"सुरजीत कुमार","h":"340","a":28,"g":"महिला","e":"WFH3424306","t":"मूल"},{"s":677,"n":"मनोज कुमार","rt":"पिता","rn":"कमलेश सिंह","h":"553","a":23,"g":"पुरुष","e":"WFH3404472","t":"मूल"},{"s":678,"n":"अनीता देवी","rt":"पति","rn":"रवी कुमार","h":"95 क","a":39,"g":"महिला","e":"WFH2002871","t":"मूल"},{"s":679,"n":"सपना","rt":"पति","rn":"बीरवहादुर","h":"498","a":21,"g":"महिला","e":"WFH3950615","t":"परिवर्धन"},{"s":680,"n":"पूरन सिंह","rt":"पिता","rn":"विजयपाल सिंह","h":"89","a":20,"g":"पुरुष","e":"WFH3950706","t":"परिवर्धन"},{"s":681,"n":"विनीता","rt":"पति","rn":"अशोक कुमार","h":"89","a":23,"g":"महिला","e":"WFH3950714","t":"परिवर्धन"},{"s":682,"n":"शिवानी","rt":"पिता","rn":"वीरबहादुर","h":"72","a":18,"g":"महिला","e":"WFH3953957","t":"परिवर्धन"},{"s":683,"n":"अकीला","rt":"पति","rn":"मुमीन खान","h":"4","a":28,"g":"महिला","e":"WFH3953999","t":"परिवर्धन"},{"s":684,"n":"सुरेंद्र सिंह","rt":"पिता","rn":"ज्योति प्रसाद","h":"95","a":55,"g":"पुरुष","e":"WFH3954120","t":"परिवर्धन"},{"s":685,"n":"सुभाष चौहान","rt":"पिता","rn":"दिनेंद्र प्रताप","h":"36","a":20,"g":"पुरुष","e":"WFH3954385","t":"परिवर्धन"},{"s":686,"n":"पवन कुमार","rt":"पिता","rn":"विजयपाल सिंह","h":"93","a":18,"g":"पुरुष","e":"WFH3960705","t":"परिवर्धन"},{"s":687,"n":"निशा कुमारी","rt":"पिता","rn":"रवेंद्र","h":"43","a":19,"g":"महिला","e":"WFH3960846","t":"परिवर्धन"},{"s":688,"n":"विकास कुमार","rt":"पिता","rn":"विजय सिंह","h":"22","a":19,"g":"पुरुष","e":"WFH3966231","t":"परिवर्धन"},{"s":689,"n":"अर्पित सिंह","rt":"पिता","rn":"विमलेश्वर सिंह","h":"37","a":18,"g":"पुरुष","e":"WFH3991056","t":"परिवर्धन"},{"s":690,"n":"छाया","rt":"पिता","rn":"सतेंद्र सिंह","h":"40","a":19,"g":"महिला","e":"WFH3991064","t":"परिवर्धन"},{"s":691,"n":"सबीना","rt":"पिता","rn":"गुलाम रसूल","h":"17","a":18,"g":"महिला","e":"WFH3991130","t":"परिवर्धन"},{"s":692,"n":"भावना","rt":"पति","rn":"हेमंत सिंह","h":"49","a":22,"g":"महिला","e":"WFH4005237","t":"परिवर्धन"},{"s":693,"n":"राघवेंद्र चौहान","rt":"पिता","rn":"शीलेन्द्र सिंह","h":"32","a":19,"g":"पुरुष","e":"WFH4006821","t":"परिवर्धन"},{"s":694,"n":"अंजली","rt":"पिता","rn":"रविंद्र प्रताप सिंह","h":"24","a":18,"g":"महिला","e":"WFH4007217","t":"परिवर्धन"},{"s":695,"n":"सरिता","rt":"पति","rn":"राजीव कुमार","h":"23","a":35,"g":"महिला","e":"WFH4007787","t":"परिवर्धन"},{"s":696,"n":"समीर","rt":"पिता","rn":"बबलू खां","h":"5","a":19,"g":"पुरुष","e":"WFH4012209","t":"परिवर्धन"},{"s":697,"n":"शोभा चौहान","rt":"पिता","rn":"पूरन सिंह","h":"46","a":29,"g":"महिला","e":"WFH4020525","t":"परिवर्धन"},{"s":698,"n":"दुर्वेश कुमार","rt":"पिता","rn":"राज कुमार","h":"49","a":25,"g":"पुरुष","e":"WFH4026787","t":"परिवर्धन"},{"s":699,"n":"मनीष बाबू","rt":"पिता","rn":"रामसनेही लाल","h":"61","a":22,"g":"पुरुष","e":"WFH4026993","t":"परिवर्धन"},{"s":700,"n":"दीवान सिंह","rt":"पिता","rn":"राज कुमार","h":"49","a":29,"g":"पुरुष","e":"WFH4027025","t":"परिवर्धन"},{"s":701,"n":"पूजा तौमर","rt":"पति","rn":"दीपक चौहान","h":"38","a":30,"g":"महिला","e":"WFH4027173","t":"परिवर्धन"},{"s":702,"n":"राधा देवी","rt":"पति","rn":"अशोक कुमार","h":"53","a":50,"g":"महिला","e":"WFH4031506","t":"परिवर्धन"},{"s":703,"n":"शिवानी","rt":"पति","rn":"अबदेश कुमार","h":"62","a":21,"g":"महिला","e":"WFH4031845","t":"परिवर्धन"},{"s":704,"n":"कु० मेघना","rt":"पति","rn":"सुरजीत सिंह","h":"36","a":26,"g":"महिला","e":"WFH4033270","t":"परिवर्धन"},{"s":705,"n":"मंजू","rt":"पिता","rn":"देवेंद्र सिंह","h":"67","a":19,"g":"महिला","e":"WFH4034492","t":"परिवर्धन"},{"s":706,"n":"रिंकू","rt":"पिता","rn":"चौब सिंह","h":"73","a":22,"g":"पुरुष","e":"WFH4034922","t":"परिवर्धन"},{"s":707,"n":"छाया देवी","rt":"पति","rn":"पवन कुमार","h":"106","a":25,"g":"महिला","e":"WFH4040614","t":"परिवर्धन"},{"s":708,"n":"सुरेंद्र सिंह","rt":"पिता","rn":"देव राज","h":"70","a":21,"g":"पुरुष","e":"WFH4057352","t":"परिवर्धन"},{"s":709,"n":"विशाल","rt":"पिता","rn":"देव राज सिंह","h":"70","a":18,"g":"पुरुष","e":"WFH4058897","t":"परिवर्धन"},{"s":710,"n":"उषा","rt":"पिता","rn":"पूरन सिंह","h":"62","a":33,"g":"महिला","e":"WFH4059259","t":"परिवर्धन"},{"s":711,"n":"कु. नीलम","rt":"पति","rn":"सुपेन्द्र सिंह","h":"93","a":29,"g":"महिला","e":"WFH4070298","t":"परिवर्धन"},{"s":712,"n":"कु. सोनम राजपूत","rt":"पति","rn":"मुन्नेश कुमार","h":"89","a":22,"g":"महिला","e":"WFH4070306","t":"परिवर्धन"},{"s":713,"n":"अजय कुमार","rt":"पिता","rn":"रामबहादुर","h":"71","a":20,"g":"पुरुष","e":"WFH4088829","t":"परिवर्धन"},{"s":714,"n":"तुलसी","rt":"पिता","rn":"रामबहादुर","h":"71","a":23,"g":"महिला","e":"WFH4088944","t":"परिवर्धन"},{"s":715,"n":"विवेक कुमार","rt":"पिता","rn":"रमेश बाबू","h":"99","a":19,"g":"पुरुष","e":"WFH4099396","t":"परिवर्धन"},{"s":716,"n":"लवली","rt":"पति","rn":"अभय कुमार","h":"92","a":27,"g":"महिला","e":"WFH4099610","t":"परिवर्धन"},{"s":717,"n":"राहुल","rt":"पिता","rn":"रमेश बाबू","h":"99","a":24,"g":"पुरुष","e":"WFH4099727","t":"परिवर्धन"},{"s":718,"n":"माया देवी","rt":"पति","rn":"सोनू कुमार","h":"23","a":30,"g":"महिला","e":"WFH4101895","t":"परिवर्धन"},{"s":719,"n":"कुमारी छाया","rt":"पति","rn":"छोटे लाल","h":"53","a":20,"g":"महिला","e":"WFH4102000","t":"परिवर्धन"},{"s":720,"n":"छोटेलाल","rt":"पिता","rn":"मुन्नालाल","h":"76","a":34,"g":"पुरुष","e":"WFH4102133","t":"परिवर्धन"},{"s":721,"n":"राखी","rt":"पति","rn":"विरेन्द्र सिंह","h":"51","a":33,"g":"महिला","e":"WFH4114435","t":"परिवर्धन"},{"s":722,"n":"अमन कुमार","rt":"पिता","rn":"विजय सिंह","h":"22","a":18,"g":"पुरुष","e":"WFH4116224","t":"परिवर्धन"},{"s":723,"n":"अंजली","rt":"पिता","rn":"राजेंद्र सिंह","h":"13","a":20,"g":"महिला","e":"WFH4116414","t":"परिवर्धन"},{"s":724,"n":"आयुष चौहान","rt":"पिता","rn":"सुधीर चौहान","h":"32","a":18,"g":"पुरुष","e":"WFH4124962","t":"परिवर्धन"},{"s":725,"n":"अंकज","rt":"पिता","rn":"मानसिंह","h":"84","a":19,"g":"पुरुष","e":"WFH4127957","t":"परिवर्धन"},{"s":726,"n":"अतुल कुमार","rt":"पिता","rn":"मान सिंह","h":"74","a":19,"g":"पुरुष","e":"WFH4140760","t":"परिवर्धन"},{"s":727,"n":"राम किशोर","rt":"पिता","rn":"दुरवीन सिंह","h":"78","a":22,"g":"पुरुष","e":"WFH4140976","t":"परिवर्धन"},{"s":728,"n":"सुलेखा","rt":"पिता","rn":"कुंवर पाल","h":"50","a":24,"g":"महिला","e":"WFH4149332","t":"परिवर्धन"},{"s":729,"n":"यमुना","rt":"पति","rn":"मोहर सिंह","h":"1","a":28,"g":"महिला","e":"WFH4164117","t":"परिवर्धन"},{"s":730,"n":"नंदकिशोर","rt":"पिता","rn":"कुमर पाल","h":"50","a":28,"g":"पुरुष","e":"WFH4164190","t":"परिवर्धन"},{"s":731,"n":"राजेंद्र कुमार","rt":"पिता","rn":"कुंवर पाल","h":"50","a":24,"g":"पुरुष","e":"WFH4177424","t":"परिवर्धन"},{"s":732,"n":"विकाश","rt":"पिता","rn":"राजू","h":"103","a":18,"g":"पुरुष","e":"WFH4177465","t":"परिवर्धन"},{"s":733,"n":"माधुरी कुमारी","rt":"पिता","rn":"राजेंद्र प्रताप","h":"45","a":19,"g":"महिला","e":"WFH4195541","t":"परिवर्धन"},{"s":734,"n":"जीतू","rt":"पिता","rn":"सतीश","h":"101","a":20,"g":"पुरुष","e":"WFH4214490","t":"परिवर्धन"},{"s":735,"n":"बबली","rt":"पति","rn":"प्रताप सिंह","h":"97","a":34,"g":"महिला","e":"WFH4214508","t":"परिवर्धन"},{"s":736,"n":"गौरी","rt":"पिता","rn":"राम सेवक","h":"64","a":20,"g":"महिला","e":"WFH4217378","t":"परिवर्धन"},{"s":737,"n":"सीमा","rt":"पिता","rn":"जयवीर सिंह","h":"87 क","a":19,"g":"महिला","e":"WFH4217394","t":"परिवर्धन"},{"s":738,"n":"माधुरी कुमारी","rt":"पिता","rn":"राजेंद्र प्रताप","h":"45","a":19,"g":"महिला","e":"WFH4217519","t":"परिवर्धन"},{"s":739,"n":"हनी","rt":"पिता","rn":"रोहन सिंह","h":"61","a":20,"g":"पुरुष","e":"WFH4220109","t":"परिवर्धन"},{"s":740,"n":"छोटे लाल","rt":"पिता","rn":"जसवंत सिंह","h":"53","a":27,"g":"पुरुष","e":"WFH4220497","t":"परिवर्धन"},{"s":741,"n":"शिखा","rt":"पति","rn":"राहुल","h":"99","a":20,"g":"महिला","e":"WFH4221131","t":"परिवर्धन"},{"s":742,"n":"अनामिका धाकरे","rt":"पिता","rn":"दिनेश सिंह","h":"3","a":21,"g":"महिला","e":"WFH4222113","t":"परिवर्धन"},{"s":743,"n":"जितेंद्र कुमार","rt":"पिता","rn":"सूरजपाल सिंह","h":"22","a":19,"g":"पुरुष","e":"WFH4222139","t":"परिवर्धन"},{"s":744,"n":"मन्तशा अब्बास","rt":"पिता","rn":"यूनुस अली","h":"14","a":19,"g":"महिला","e":"WFH4222238","t":"परिवर्धन"},{"s":745,"n":"गौरव कुमार","rt":"पिता","rn":"सूरज पाल","h":"22","a":21,"g":"पुरुष","e":"WFH4222543","t":"परिवर्धन"},{"s":746,"n":"करिश्मा","rt":"पति","rn":"जयवीर कुमार","h":"103","a":28,"g":"महिला","e":"WFH4229043","t":"परिवर्धन"},{"s":747,"n":"हेमलता","rt":"पति","rn":"छोटेलाल","h":"76","a":31,"g":"महिला","e":"WFH4229068","t":"परिवर्धन"},{"s":748,"n":"विद्याराम","rt":"पिता","rn":"चोखेलाल","h":"54","a":66,"g":"पुरुष","e":"WFH4229084","t":"परिवर्धन"},{"s":749,"n":"ज्योति","rt":"पिता","rn":"चिंता राम","h":"84","a":23,"g":"महिला","e":"WFH4232351","t":"परिवर्धन"},{"s":750,"n":"चंदा देवी","rt":"पति","rn":"बीरेंद्र सिंह","h":"38","a":35,"g":"महिला","e":"WFH4240776","t":"परिवर्धन"},{"s":751,"n":"पिंकी","rt":"पति","rn":"नरेंद्र चौहान","h":"38","a":44,"g":"महिला","e":"WFH4240792","t":"परिवर्धन"}];
+
+    // Devanagari to Latin phonetic transliteration helper so English queries like "Mo", "Raj", "Suresh" match Hindi names smoothly
+    const DEV_MAP = {
+      'अ':'a','आ':'aa','इ':'i','ई':'ee','उ':'u','ऊ':'oo','ऋ':'ri','ए':'e','ऐ':'ai','ओ':'o','औ':'au',
+      'क':'k','ख':'kh','ग':'g','घ':'gh','ङ':'ng',
+      'च':'ch','छ':'chh','ज':'j','झ':'jh','ञ':'ny',
+      'ट':'t','ठ':'th','ड':'d','ढ':'dh','ण':'n',
+      'त':'t','थ':'th','द':'d','ध':'dh','न':'n',
+      'प':'p','फ':'ph','ब':'b','भ':'bh','म':'m',
+      'य':'y','र':'r','ल':'l','व':'v','श':'sh','ष':'sh','स':'s','ह':'h',
+      'क्ष':'ksh','त्र':'tr','ज्ञ':'gy','ड़':'d','ढ़':'dh','फ़':'f','ज़':'z','क़':'q','ख़':'kh','ग़':'gh',
+      'ा':'a','ि':'i','ी':'ee','ु':'u','ू':'oo','ृ':'ri','े':'e','ै':'ai','ो':'o','ौ':'au',
+      'ं':'n','ँ':'n','ः':'h','्':'','़':'','०':'0','१':'1','२':'2','३':'3','४':'4','५':'5','६':'6','७':'7','८':'8','९':'9'
+    };
+
+    function devToPhonetic(str) {
+      if (!str) return '';
+      let out = '';
+      const chars = Array.from(str);
+      for (let i = 0; i < chars.length; i++) {
+        const c = chars[i];
+        const next = chars[i + 1] || '';
+        if (DEV_MAP[c] !== undefined) {
+          out += DEV_MAP[c];
+          // Add implicit 'a' after consonants if not followed by matra/halant/space
+          const isConsonant = /[क-हड़-य]/.test(c);
+          const nextIsMatraOrHalant = /[ा-ौ्ंँः]/.test(next);
+          if (isConsonant && !nextIsMatraOrHalant && next && next !== ' ') {
+            out += 'a';
+          }
+        } else {
+          out += c.toLowerCase();
+        }
+      }
+      return out
+        .replace(/aa/g, 'a')
+        .replace(/ee/g, 'i')
+        .replace(/oo/g, 'u')
+        .replace(/v/g, 'w')
+        .replace(/ph/g, 'f')
+        .replace(/sh/g, 's');
+    }
+
+    function normalizeDigits(str) {
+      return String(str || '').replace(/[०-९]/g, d => '०१२३४५६७८९'.indexOf(d));
+    }
+
+    function normalizeHouseKey(h) {
+      const clean = normalizeDigits(h).replace(/\s+/g, '').trim();
+      const match = clean.match(/^0*(\d+)(.*)$/);
+      if (!match) return { num: 999999, suffix: clean, base: clean };
+      const num = parseInt(match[1], 10);
+      const suffix = match[2] || '';
+      return { num, suffix, base: String(num) + suffix };
+    }
+
+    // Precompute normalized search & sort fields for all 751 records
+    const PREPARED_VOTERS = VOTERS_DATA.map(v => {
+      const hk = normalizeHouseKey(v.h);
+      const cleanHouse = normalizeDigits(v.h).trim();
+      const nPh = devToPhonetic(v.n);
+      const rnPh = devToPhonetic(v.rn);
+      return {
+        ...v,
+        houseNum: hk.num,
+        houseSuffix: hk.suffix,
+        houseBase: hk.base,
+        cleanHouse,
+        nLower: v.n.toLowerCase(),
+        rnLower: v.rn.toLowerCase(),
+        eLower: v.e.toLowerCase(),
+        nPh,
+        rnPh
+      };
+    });
+
+    // Default sort: House Number ascending, then Serial Number ascending
+    PREPARED_VOTERS.sort((a, b) => {
+      if (a.houseNum !== b.houseNum) return a.houseNum - b.houseNum;
+      if (a.houseSuffix !== b.houseSuffix) return a.houseSuffix.localeCompare(b.houseSuffix, 'hi');
+      return a.s - b.s;
+    });
+
+    // Application State
+    const state = {
+      query: '',
+      field: 'all',
+      matchMode: 'start', // 'start' or 'anywhere'
+      listType: 'all',
+      gender: 'all',
+      quickNew: false,
+      quickSenior: false,
+      ageRange: 'all',
+      selectedSerial: null,
+      visibleLimit: 80,
+      lastPrintSlipText: ''
+    };
+
+    const searchInput = document.getElementById('searchInput');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+    const toggleFilterBtn = document.getElementById('toggleFilterBtn');
+    const filterDrawer = document.getElementById('filterDrawer');
+    const fieldSelect = document.getElementById('fieldSelect');
+    const modeStartBtn = document.getElementById('modeStartBtn');
+    const modeAnywhereBtn = document.getElementById('modeAnywhereBtn');
+    const ageRangeSelect = document.getElementById('ageRangeSelect');
+    const detailCard = document.getElementById('detailCard');
+    const voterList = document.getElementById('voterList');
+    const emptyState = document.getElementById('emptyState');
+    const loadMoreWrap = document.getElementById('loadMoreWrap');
+    const resultCountBadge = document.getElementById('resultCountBadge');
+    const activeFilterSummary = document.getElementById('activeFilterSummary');
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        t.style.display = 'none';
+      }, 2600);
+    }
+
+    function copyTextSafe(text, successMsg) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successMsg);
+        }).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        showToast('कृपया टेक्स्ट चुनकर कॉपी करें');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function collapseFilters() {
+      filterDrawer.classList.add('collapsed');
+      toggleFilterBtn.classList.remove('active');
+      toggleFilterBtn.textContent = 'फ़िल्टर दिखाएँ';
+    }
+
+    function toggleFilters() {
+      const isCollapsed = filterDrawer.classList.contains('collapsed');
+      if (isCollapsed) {
+        filterDrawer.classList.remove('collapsed');
+        toggleFilterBtn.classList.add('active');
+        toggleFilterBtn.textContent = 'फ़िल्टर छिपाएँ';
+      } else {
+        collapseFilters();
+      }
+    }
+
+    toggleFilterBtn.addEventListener('click', toggleFilters);
+
+    function matchString(target, q, mode) {
+      if (!target) return false;
+      if (mode === 'start') {
+        if (target.startsWith(q)) return true;
+        // Also match start of any word in the name
+        const words = target.split(/\s+/);
+        return words.some(w => w.startsWith(q));
+      }
+      return target.includes(q);
+    }
+
+    function matchesQuery(v, rawQ, field, mode) {
+      if (!rawQ) return true;
+      const qNorm = normalizeDigits(rawQ).trim().toLowerCase();
+      const qPhonetic = devToPhonetic(qNorm);
+
+      const checkName = () =>
+        matchString(v.nLower, qNorm, mode) ||
+        (qPhonetic && matchString(v.nPh, qPhonetic, mode));
+
+      const checkRelation = () =>
+        matchString(v.rnLower, qNorm, mode) ||
+        (qPhonetic && matchString(v.rnPh, qPhonetic, mode));
+
+      const checkHouse = () => {
+        const qHouseBase = qNorm.replace(/^0+/, '') || qNorm;
+        if (mode === 'start') {
+          return v.cleanHouse.startsWith(qNorm) || v.houseBase.startsWith(qHouseBase);
+        }
+        return v.cleanHouse.includes(qNorm) || v.houseBase.includes(qHouseBase);
+      };
+
+      const checkEpic = () => matchString(v.eLower, qNorm, mode);
+      const checkAge = () => String(v.a) === qNorm || (mode === 'anywhere' && String(v.a).includes(qNorm));
+
+      if (field === 'name') return checkName();
+      if (field === 'relation') return checkRelation();
+      if (field === 'house') return checkHouse();
+      if (field === 'epic') return checkEpic();
+      if (field === 'age') return checkAge();
+
+      return checkName() || checkRelation() || checkHouse() || checkEpic() || checkAge();
+    }
+
+    function getFilteredVoters() {
+      return PREPARED_VOTERS.filter(v => {
+        if (state.listType !== 'all' && v.t !== state.listType) return false;
+        if (state.gender !== 'all' && v.g !== state.gender) return false;
+        if (state.quickNew && (v.a < 18 || v.a > 21)) return false;
+        if (state.quickSenior && v.a < 80) return false;
+        if (state.ageRange !== 'all') {
+          if (state.ageRange === '18-21' && (v.a < 18 || v.a > 21)) return false;
+          if (state.ageRange === '22-35' && (v.a < 22 || v.a > 35)) return false;
+          if (state.ageRange === '36-59' && (v.a < 36 || v.a > 59)) return false;
+          if (state.ageRange === '60-79' && (v.a < 60 || v.a > 79)) return false;
+          if (state.ageRange === '80+' && v.a < 80) return false;
+        }
+        return matchesQuery(v, state.query, state.field, state.matchMode);
+      });
+    }
+
+    function updateSummaryText() {
+      const parts = [];
+      if (state.query.trim()) {
+        parts.push(`खोज: "${state.query.trim()}" (${state.matchMode === 'start' ? 'शुरू से' : 'कहीं भी'})`);
+      }
+      if (state.listType !== 'all') parts.push(state.listType);
+      if (state.gender !== 'all') parts.push(state.gender);
+      if (state.quickNew) parts.push('नए मतदाता (18-21)');
+      if (state.quickSenior) parts.push('वरिष्ठ नागरिक (80+)');
+      if (state.ageRange !== 'all') parts.push(`आयु: ${state.ageRange}`);
+      activeFilterSummary.textContent = parts.length ? `फ़िल्टर: ${parts.join(' • ')}` : '';
+    }
+
+    function renderList() {
+      const filtered = getFilteredVoters();
+      resultCountBadge.textContent = `${filtered.length} प्रविष्टियाँ`;
+      updateSummaryText();
+
+      if (filtered.length === 0) {
+        voterList.innerHTML = '';
+        emptyState.classList.add('show');
+        loadMoreWrap.style.display = 'none';
+        return;
+      }
+
+      emptyState.classList.remove('show');
+      const slice = filtered.slice(0, state.visibleLimit);
+
+      voterList.innerHTML = slice.map(v => {
+        const isSelected = state.selectedSerial === v.s;
+        const typeTag = v.t === 'परिवर्धन'
+          ? '<span class="tag-add">परिवर्धन</span>'
+          : (v.t === 'विलोपित' ? '<span class="tag-del">विलोपित</span>' : '');
+        return `
+          <article class="voter-card ${isSelected ? 'selected' : ''} ${v.t === 'विलोपित' ? 'deleted' : ''}" onclick="selectVoter(${v.s})">
+            <div class="vc-top">
+              <div class="vc-name-wrap">
+                <span class="vc-serial">#${v.s}</span>
+                <span class="vc-name">${v.n}</span>
+                ${typeTag}
+              </div>
+              <span class="vc-house">म.सं. ${v.h}</span>
+            </div>
+            <div class="vc-mid">${v.rt} का नाम: <strong>${v.rn}</strong></div>
+            <div class="vc-bottom">
+              <span>आयु: <strong>${v.a} वर्ष</strong> • ${v.g}</span>
+              <span class="vc-epic">${v.e}</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      if (filtered.length > state.visibleLimit) {
+        loadMoreWrap.style.display = 'block';
+        document.getElementById('loadMoreBtn').textContent = `और मतदाता दिखाएँ (${filtered.length - state.visibleLimit} शेष)`;
+      } else {
+        loadMoreWrap.style.display = 'none';
+      }
+    }
+
+    function getFamilyMembers(voter) {
+      return PREPARED_VOTERS.filter(m => m.houseBase === voter.houseBase)
+        .sort((a, b) => a.s - b.s);
+    }
+
+    function formatSingleSlipText(v) {
+      return [
+        `*निर्वाचक पर्ची - 2026*`,
+        `विधानसभा: ${BOOTH_INFO.ac}`,
+        `भाग संख्या: ${BOOTH_INFO.part} | बूथ: ${BOOTH_INFO.booth}`,
+        `अनुभाग: ${BOOTH_INFO.section}`,
+        `-------------------------`,
+        `क्रम संख्या: #${v.s}`,
+        `मतदाता नाम: ${v.n}`,
+        `${v.rt} का नाम: ${v.rn}`,
+        `मकान संख्या: ${v.h}`,
+        `आयु / लिंग: ${v.a} वर्ष / ${v.g}`,
+        `EPIC नंबर: ${v.e}`,
+        `सूची स्थिति: ${v.t} नामावली`
+      ].join('
+');
+    }
+
+    function formatFamilySlipText(v, members) {
+      const lines = [
+        `*परिवार निर्वाचक पर्ची - 2026*`,
+        `विधानसभा: ${BOOTH_INFO.ac}`,
+        `भाग संख्या: ${BOOTH_INFO.part} | बूथ: ${BOOTH_INFO.booth}`,
+        `मकान संख्या: ${v.h} (कुल ${members.length} सदस्य)`,
+        `-------------------------`
+      ];
+      members.forEach((m, idx) => {
+        lines.push(`${idx + 1}. #${m.s} *${m.n}* (${m.rt}: ${m.rn}) | आयु: ${m.a} (${m.g}) | EPIC: ${m.e}`);
+      });
+      return lines.join('
+');
+    }
+
+    function openWhatsAppFlow(text, title) {
+      copyTextSafe(text, 'संदेश कॉपी हो गया! WhatsApp खुल रहा है...');
+      const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`;
+      document.getElementById('shareModalTitle').textContent = title;
+      document.getElementById('shareTextArea').value = text;
+      document.getElementById('waDirectLink').href = waUrl;
+      document.getElementById('shareModal').classList.add('open');
+
+      // Try opening WhatsApp directly while keeping fallback modal visible so webviews never get stuck
+      try {
+        window.open(waUrl, '_blank', 'noopener');
+      } catch (e) {}
+    }
+
+    function openPrintFlow(v, isFamily) {
+      const members = isFamily ? getFamilyMembers(v) : [v];
+      state.lastPrintSlipText = isFamily ? formatFamilySlipText(v, members) : formatSingleSlipText(v);
+      document.getElementById('printModalTitle').textContent = isFamily
+        ? `परिवार पर्ची प्रिंट (मकान सं. ${v.h})`
+        : `मतदाता पर्ची प्रिंट (#${v.s} ${v.n})`;
+
+      let rowsHtml = members.map(m => `
+        <tr>
+          <td><strong>#${m.s}</strong></td>
+          <td><strong>${m.n}</strong></td>
+          <td>${m.rt}: ${m.rn}</td>
+          <td>${m.a} / ${m.g}</td>
+          <td><strong>${m.e}</strong></td>
+        </tr>
+      `).join('');
+
+      document.getElementById('printSheetContainer').innerHTML = `
+        <div class="slip-sheet">
+          <div class="slip-head">
+            <h3>निर्वाचक नामावली 2026 • मतदाता पर्ची</h3>
+            <p><strong>${BOOTH_INFO.ac}</strong> | भाग संख्या: <strong>${BOOTH_INFO.part}</strong></p>
+            <p>मतदान केंद्र: <strong>${BOOTH_INFO.booth}</strong></p>
+            <p>अनुभाग: ${BOOTH_INFO.section} | मकान संख्या: <strong>${v.h}</strong></p>
+          </div>
+          <table class="slip-table">
+            <thead>
+              <tr>
+                <th>क्र.सं.</th>
+                <th>मतदाता का नाम</th>
+                <th>संबंधी का नाम</th>
+                <th>आयु/लिंग</th>
+                <th>EPIC नंबर</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>
+      `;
+
+      document.getElementById('printModal').classList.add('open');
+      setTimeout(() => {
+        triggerSystemPrint();
+      }, 250);
+    }
+
+    function triggerSystemPrint() {
+      try {
+        window.print();
+      } catch (e) {
+        showToast('प्रिंट संवाद उपलब्ध नहीं है — नीचे से पर्ची कॉपी या सेव करें');
+      }
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+
+    function selectVoter(serial) {
+      state.selectedSerial = serial;
+      const v = PREPARED_VOTERS.find(item => item.s === serial);
+      if (!v) return;
+
+      const members = getFamilyMembers(v);
+      const familyHtml = members.map(m => `
+        <div class="family-member-row ${m.s === v.s ? 'current' : ''}" onclick="selectVoter(${m.s})">
+          <div>
+            <div class="fm-main">#${m.s} ${m.n} ${m.s === v.s ? '(चयनित)' : ''}</div>
+            <div class="fm-sub">${m.rt}: ${m.rn} • ${m.a} वर्ष (${m.g})</div>
+          </div>
+          <div class="fm-epic">${m.e}</div>
+        </div>
+      `).join('');
+
+      detailCard.innerHTML = `
+        <div class="detail-header">
+          <div class="detail-title-wrap">
+            <span class="serial-pill">#${v.s}</span>
+            <span class="detail-name">${v.n}</span>
+          </div>
+          <button type="button" class="close-detail-btn" onclick="closeDetail()">बंद करें ✕</button>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-box">
+            <div class="info-label">मतदाता नाम</div>
+            <div class="info-val">${v.n}</div>
+            <div class="info-sub">क्रम संख्या: #${v.s} • ${v.t} नामावली</div>
+          </div>
+          <div class="info-box">
+            <div class="info-label">${v.rt} का नाम</div>
+            <div class="info-val">${v.rn}</div>
+            <div class="info-sub">अनुभाग: ${BOOTH_INFO.section}</div>
+          </div>
+          <div class="info-box">
+            <div class="info-label">मकान संख्या व आयु/लिंग</div>
+            <div class="info-val">म.सं. ${v.h} • ${v.a} वर्ष (${v.g})</div>
+            <div class="info-sub">आयु/लिंग: ${v.a} Yrs / ${v.g === 'पुरुष' ? 'Male' : 'Female'}</div>
+          </div>
+          <div class="info-box">
+            <div class="info-label">EPIC नंबर व मतदान केंद्र</div>
+            <div class="info-val epic-val">${v.e}</div>
+            <div class="info-sub">भाग ${BOOTH_INFO.part} • प्रा.पा. घाघऊ नगला पाण्डे</div>
+          </div>
+        </div>
+
+        <div class="action-stack">
+          <button type="button" class="act-btn btn-wa" id="waSingleBtn">📲 WhatsApp पर्ची</button>
+          <div class="action-grid-2">
+            <button type="button" class="act-btn btn-blue" id="copyEpicBtn">📋 EPIC कॉपी करें</button>
+            <button type="button" class="act-btn btn-teal" id="copyFullBtn">📄 विवरण कॉपी करें</button>
+          </div>
+          <div class="action-grid-2">
+            <button type="button" class="act-btn btn-orange" id="printSingleBtn">🖨️ पर्ची प्रिंट करें</button>
+            <button type="button" class="act-btn btn-purple" id="printFamilyBtn">👨‍👩‍👧‍👦 परिवार पर्ची प्रिंट</button>
+          </div>
+        </div>
+
+        <div class="family-section">
+          <div class="family-header">
+            <span>इसी मकान संख्या के सदस्य:</span>
+            <span class="house-badge">मकान सं. ${v.h}</span>
+            <span class="member-count-badge">${members.length} सदस्य</span>
+          </div>
+          <div class="action-grid-2" style="margin-bottom:8px;">
+            <button type="button" class="act-btn btn-wa" id="waFamilyBtn" style="padding:8px;">📲 परिवार WhatsApp</button>
+            <button type="button" class="act-btn btn-purple" id="printFamilyBtn2" style="padding:8px;">🖨️ परिवार पर्ची प्रिंट</button>
+          </div>
+          <div class="family-list">${familyHtml}</div>
+        </div>
+      `;
+
+      detailCard.classList.add('open');
+
+      document.getElementById('copyEpicBtn').onclick = () => copyTextSafe(v.e, `EPIC कॉपी हो गया: ${v.e}`);
+      document.getElementById('copyFullBtn').onclick = () => copyTextSafe(formatSingleSlipText(v), 'मतदाता विवरण कॉपी हो गया');
+      document.getElementById('waSingleBtn').onclick = () => openWhatsAppFlow(formatSingleSlipText(v), `WhatsApp पर्ची (#${v.s} ${v.n})`);
+      document.getElementById('waFamilyBtn').onclick = () => openWhatsAppFlow(formatFamilySlipText(v, members), `परिवार WhatsApp पर्ची (म.सं. ${v.h})`);
+      document.getElementById('printSingleBtn').onclick = () => openPrintFlow(v, false);
+      document.getElementById('printFamilyBtn').onclick = () => openPrintFlow(v, true);
+      document.getElementById('printFamilyBtn2').onclick = () => openPrintFlow(v, true);
+
+      renderList();
+      detailCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function closeDetail() {
+      state.selectedSerial = null;
+      detailCard.classList.remove('open');
+      renderList();
+    }
+
+    // Search & Filter Events
+    searchInput.addEventListener('input', (e) => {
+      state.query = e.target.value;
+      clearSearchBtn.classList.toggle('visible', state.query.length > 0);
+      collapseFilters(); // Auto-collapse filters on typing so results stay directly under search bar
+      state.visibleLimit = 80;
+      renderList();
+    });
+
+    clearSearchBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      state.query = '';
+      clearSearchBtn.classList.remove('visible');
+      state.visibleLimit = 80;
+      renderList();
+      searchInput.focus();
+    });
+
+    fieldSelect.addEventListener('change', (e) => {
+      state.field = e.target.value;
+      collapseFilters();
+      state.visibleLimit = 80;
+      renderList();
+    });
+
+    modeStartBtn.addEventListener('click', () => {
+      state.matchMode = 'start';
+      modeStartBtn.classList.add('active');
+      modeAnywhereBtn.classList.remove('active');
+      collapseFilters();
+      renderList();
+    });
+
+    modeAnywhereBtn.addEventListener('click', () => {
+      state.matchMode = 'anywhere';
+      modeAnywhereBtn.classList.add('active');
+      modeStartBtn.classList.remove('active');
+      collapseFilters();
+      renderList();
+    });
+
+    document.querySelectorAll('#listTypeGroup .filter-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#listTypeGroup .filter-pill').forEach(b => b.classList.remove('active-indigo'));
+        btn.classList.add('active-indigo');
+        state.listType = btn.dataset.type;
+        collapseFilters();
+        state.visibleLimit = 80;
+        renderList();
+      });
+    });
+
+    document.querySelectorAll('#genderGroup .filter-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#genderGroup .filter-pill').forEach(b => b.classList.remove('active-purple'));
+        btn.classList.add('active-purple');
+        state.gender = btn.dataset.gender;
+        collapseFilters();
+        state.visibleLimit = 80;
+        renderList();
+      });
+    });
+
+    document.getElementById('quickNewBtn').addEventListener('click', (e) => {
+      state.quickNew = !state.quickNew;
+      if (state.quickNew) {
+        state.quickSenior = false;
+        document.getElementById('quickSeniorBtn').classList.remove('active');
+      }
+      e.target.classList.toggle('active', state.quickNew);
+      collapseFilters();
+      state.visibleLimit = 80;
+      renderList();
+    });
+
+    document.getElementById('quickSeniorBtn').addEventListener('click', (e) => {
+      state.quickSenior = !state.quickSenior;
+      if (state.quickSenior) {
+        state.quickNew = false;
+        document.getElementById('quickNewBtn').classList.remove('active');
+      }
+      e.target.classList.toggle('active', state.quickSenior);
+      collapseFilters();
+      state.visibleLimit = 80;
+      renderList();
+    });
+
+    ageRangeSelect.addEventListener('change', (e) => {
+      state.ageRange = e.target.value;
+      collapseFilters();
+      state.visibleLimit = 80;
+      renderList();
+    });
+
+    function resetAllFilters() {
+      searchInput.value = '';
+      state.query = '';
+      clearSearchBtn.classList.remove('visible');
+      state.field = 'all';
+      fieldSelect.value = 'all';
+      state.matchMode = 'start';
+      modeStartBtn.classList.add('active');
+      modeAnywhereBtn.classList.remove('active');
+      state.listType = 'all';
+      document.querySelectorAll('#listTypeGroup .filter-pill').forEach((b, i) => b.classList.toggle('active-indigo', i === 0));
+      state.gender = 'all';
+      document.querySelectorAll('#genderGroup .filter-pill').forEach((b, i) => b.classList.toggle('active-purple', i === 0));
+      state.quickNew = false;
+      state.quickSenior = false;
+      document.getElementById('quickNewBtn').classList.remove('active');
+      document.getElementById('quickSeniorBtn').classList.remove('active');
+      state.ageRange = 'all';
+      ageRangeSelect.value = 'all';
+      state.visibleLimit = 80;
+      renderList();
+    }
+
+    document.getElementById('resetAllBtn').addEventListener('click', resetAllFilters);
+    document.getElementById('emptyResetBtn').addEventListener('click', resetAllFilters);
+
+    document.getElementById('loadMoreBtn').addEventListener('click', () => {
+      state.visibleLimit += 100;
+      renderList();
+    });
+
+    // Modal action buttons
+    document.getElementById('copyModalTextBtn').addEventListener('click', () => {
+      copyTextSafe(document.getElementById('shareTextArea').value, 'WhatsApp संदेश कॉपी हो गया');
+    });
+
+    document.getElementById('nativeShareBtn').addEventListener('click', async () => {
+      const text = document.getElementById('shareTextArea').value;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: 'मतदाता पर्ची 2026', text });
+        } catch (e) {}
+      } else {
+        copyTextSafe(text, 'संदेश कॉपी हो गया — अब किसी भी ऐप में पेस्ट करें');
+      }
+    });
+
+    document.getElementById('copySlipTextBtn').addEventListener('click', () => {
+      copyTextSafe(state.lastPrintSlipText, 'पर्ची विवरण कॉपी हो गया');
+    });
+
+    // PWA Service Worker & Install Prompt
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+
+    let deferredPrompt = null;
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      document.getElementById('installBanner').classList.add('show');
+    });
+
+    document.getElementById('installAppBtn').addEventListener('click', async () => {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      const choice = await deferredPrompt.userChoice;
+      if (choice && choice.outcome === 'accepted') {
+        document.getElementById('installBanner').classList.remove('show');
+      }
+      deferredPrompt = null;
+    });
+
+    // Initial render
+    renderList();
+  </script>
+</body>
+</html>
 
